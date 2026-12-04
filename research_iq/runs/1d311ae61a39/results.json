@@ -1,0 +1,1999 @@
+{
+  "run_id": "1d311ae61a39",
+  "filename": "MITS_03.01_02.pdf",
+  "filepath": "C:\\Users\\Admin\\Desktop\\research_iq\\runs\\1d311ae61a39\\MITS_03.01_02.pdf",
+  "is_sample": false,
+  "analyses": {
+    "citation": {
+      "filename": "MITS_03.01_02.pdf",
+      "total_references": 33,
+      "references_checked": 25,
+      "verified_count": 6,
+      "mismatch_count": 11,
+      "not_found_count": 8,
+      "in_text_citations": {
+        "numeric_citations_count": 73,
+        "unique_numeric_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "author_year_citations_count": 0,
+        "total_in_text": 73
+      },
+      "high_severity_issues": 11,
+      "medium_severity_issues": 8,
+      "low_severity_issues": 0,
+      "citation_health_score": 16.8,
+      "findings": [
+        {
+          "Category": "Reference Metadata Mismatch",
+          "Severity": "High",
+          "Reference": "[1] R. Badia-Melis, U. Mc Carthy, L. Ruiz-Garcia, J. Garcia-Hierro, and J. Robla Villalba, \u201cNew trends in cold chain monitoring applications - A review,\u201d Food Control, vol. 86, pp. 170\u2013182, 2018. https://doi.org/10.1016/ j.foodcont.2017.11.022",
+          "Issues": "Publication year mismatch (cited 2018 vs indexed 2024).",
+          "Recommended Action": "Verify the title, author, year and DOI against the original publication."
+        },
+        {
+          "Category": "Reference Metadata Mismatch",
+          "Severity": "High",
+          "Reference": "[2] Winnesota, \u201cRefrigerated transportation & the cold chain: Making innovation & globalization possible,\u201d 2023. https://www.winnesota.com/coldchain/",
+          "Issues": "Publication year mismatch (cited 2023 vs indexed 2016).",
+          "Recommended Action": "Verify the title, author, year and DOI against the original publication."
+        },
+        {
+          "Category": "Reference Metadata Mismatch",
+          "Severity": "High",
+          "Reference": "[3] Y. Zhao, X. Zhang, and X. Xu, \u201cApplication and research progress of cold storage technology in cold chain transportation and distribution,\u201d J. Therm. Anal. Calorim., vol. 139, pp. 1419\u20131434, 2020. https://doi.org/10.1 007/s10973-019-08400-8",
+          "Issues": "Publication year mismatch (cited 2020 vs indexed 2024).",
+          "Recommended Action": "Verify the title, author, year and DOI against the original publication."
+        },
+        {
+          "Category": "Reference Metadata Mismatch",
+          "Severity": "High",
+          "Reference": "[4] Winnesota, \u201cWhat is refrigerated transportation?\u201d 2023. https://www.winnesota.com/news/refrigeratedtrans portation/",
+          "Issues": "Publication year mismatch (cited 2023 vs indexed 2016).",
+          "Recommended Action": "Verify the title, author, year and DOI against the original publication."
+        },
+        {
+          "Category": "Reference Metadata Mismatch",
+          "Severity": "High",
+          "Reference": "[6] WHO, \u201cTemperature-controlled transport operations by road and by air,\u201d 2015. https://cdn.who.int/media/docs /default-source/medicines/norms-and-standards/guidelines/distribution/trs961-annex9-supp12.pdf",
+          "Issues": "Publication year mismatch (cited 2015 vs indexed 2027).",
+          "Recommended Action": "Verify the title, author, year and DOI against the original publication."
+        },
+        {
+          "Category": "Reference Verification",
+          "Severity": "Medium",
+          "Reference": "[8] International Refrigerated Transportation Association, \u201cRefrigerated transportation best practices guide - ad- vancing the sanitary transportation of human and animal food,\u201d 2017. https://www.gcca.org/legacy-system/R efrigerated%20Transportation%20Best%20Practices%20Guide%20WEB.pdf",
+          "Issues": "Reference was not found in Semantic Scholar / Crossref / OpenAlex.",
+          "Recommended Action": "Manually verify the reference using the publisher's website or another scholarly database."
+        },
+        {
+          "Category": "Reference Verification",
+          "Severity": "Medium",
+          "Reference": "[9] Pravno Informacioni System, \u201cSmernice dobre prakse u distribuciji,\u201d 2016. http://www.pravno-informacioni- sistem.rs/SlGlasnikPortal/eli/rep/sgrs/ministarstva/drugiakt/2016/13/1/reg",
+          "Issues": "Reference was not found in Semantic Scholar / Crossref / OpenAlex.",
+          "Recommended Action": "Manually verify the reference using the publisher's website or another scholarly database."
+        },
+        {
+          "Category": "Reference Verification",
+          "Severity": "Medium",
+          "Reference": "[10] Tradeready, \u201cInnovation in global cold chain transport is helping to reduce food and medical waste,\u201d 2015. https://www.tradeready.ca/2015/trade-takeaways/innovation-global-cold-chain-transport-helping-reduce-foo d-medical-waste/",
+          "Issues": "Reference was not found in Semantic Scholar / Crossref / OpenAlex.",
+          "Recommended Action": "Manually verify the reference using the publisher's website or another scholarly database."
+        },
+        {
+          "Category": "Reference Metadata Mismatch",
+          "Severity": "High",
+          "Reference": "[11] ORBCOMM, \u201cAdvanced reefer monitoring and telematics solutions,\u201d 2024. https://www.orbcomm.com/en/s olutions/transportation/reefer-monitoring",
+          "Issues": "Publication year mismatch (cited 2024 vs indexed 2016).",
+          "Recommended Action": "Verify the title, author, year and DOI against the original publication."
+        },
+        {
+          "Category": "Reference Metadata Mismatch",
+          "Severity": "High",
+          "Reference": "[12] WHO, \u201cTemperature and humidity monitoring systems for transport operations,\u201d 2015. https://www.who.int/ docs/default-source/medicines/norms-and-standards/guidelines/distribution/trs961-annex9-supp15.pdf?sfvrs n=cd633a05 2",
+          "Issues": "Publication year mismatch (cited 2015 vs indexed 2027).",
+          "Recommended Action": "Verify the title, author, year and DOI against the original publication."
+        },
+        {
+          "Category": "Reference Metadata Mismatch",
+          "Severity": "High",
+          "Reference": "[14] Envirotainer, \u201cTop 5 benefits of an active cold chain in pharma air freight,\u201d 2019. https://www.envirotainer.c om/resources/industry-insights/2019/an-active-cold-chain-in-pharma-air-freight/",
+          "Issues": "Publication year mismatch (cited 2019 vs indexed 2016).",
+          "Recommended Action": "Verify the title, author, year and DOI against the original publication."
+        },
+        {
+          "Category": "Reference Metadata Mismatch",
+          "Severity": "High",
+          "Reference": "[15] HPRA, \u201cGuide to control and monitoring of storage and transportation temperature conditions for medic- inal products and active substances,\u201d 2020. https://www.hpra.ie/docs/default-source/publications-forms/gui dance-documents/ia-g0011-guide-to-control-and-monitoring-of-storage-and-transportation-conditions-v2.p df?sfvrsn=18",
+          "Issues": "Publication year mismatch (cited 2020 vs indexed 2010).",
+          "Recommended Action": "Verify the title, author, year and DOI against the original publication."
+        },
+        {
+          "Category": "Reference Metadata Mismatch",
+          "Severity": "High",
+          "Reference": "[16] Food Logistics, \u201cTemperature control technology boosts cold transport capabilities,\u201d 2014. https://www.foodlo gistics.com/transportation/cold-chain/article/12001796/temperature-control-technology-boosts-cold-transpor t-capabilities 29",
+          "Issues": "Publication year mismatch (cited 2014 vs indexed 2024).",
+          "Recommended Action": "Verify the title, author, year and DOI against the original publication."
+        },
+        {
+          "Category": "Reference Verification",
+          "Severity": "Medium",
+          "Reference": "[17] WHO, \u201cTemperature and humidity monitoring systems for fixed storage areas,\u201d Tech. Rep., 2015. https://cdn. who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/distribution/trs961-annex9-su pp6.pdf?sfvrsn=f7bf9011 2&download=true",
+          "Issues": "Reference was not found in Semantic Scholar / Crossref / OpenAlex.",
+          "Recommended Action": "Manually verify the reference using the publisher's website or another scholarly database."
+        },
+        {
+          "Category": "Reference Verification",
+          "Severity": "Medium",
+          "Reference": "[20] Tinytag, \u201cEnvironmental monitoring in pharmaceutical warehouses,\u201d 2023. https://www.geminidataloggers.co m/info/temperature-rh-monitoring-pharmaceutical-warehouse",
+          "Issues": "Reference was not found in Semantic Scholar / Crossref / OpenAlex.",
+          "Recommended Action": "Manually verify the reference using the publisher's website or another scholarly database."
+        },
+        {
+          "Category": "Reference Verification",
+          "Severity": "Medium",
+          "Reference": "[21] K. Mohanraj, S. Vijayalakshmi, N. Balaji, R. Chithrakkannan, and R. Karthikeyan, \u201cSmart warehouse moni- toring using IoT,\u201d Int. J. Eng. Adv. Tech., vol. 8, no. 6, pp. 3597\u20133600, 2019. https://doi.org/10.35940/ijeat.F 9355.088619",
+          "Issues": "Reference was not found in Semantic Scholar / Crossref / OpenAlex.",
+          "Recommended Action": "Manually verify the reference using the publisher's website or another scholarly database."
+        },
+        {
+          "Category": "Reference Verification",
+          "Severity": "Medium",
+          "Reference": "[23] MadgeTech, \u201cWarehouse monitoring and mapping \u2013 A step by step guide for good manufacturing practices,\u201d 2014. https://www.valutemp.net/MadgeTech%20Warehouse%20Brochure-p.pdf",
+          "Issues": "Reference was not found in Semantic Scholar / Crossref / OpenAlex.",
+          "Recommended Action": "Manually verify the reference using the publisher's website or another scholarly database."
+        },
+        {
+          "Category": "Reference Metadata Mismatch",
+          "Severity": "High",
+          "Reference": "[24] AKCP, \u201cWireless warehouse temperature monitoring,\u201d 2023. https://www.akcp.com/solutions/warehouse-tem perature-monitoring/",
+          "Issues": "Publication year mismatch (cited 2023 vs indexed 1925).",
+          "Recommended Action": "Verify the title, author, year and DOI against the original publication."
+        },
+        {
+          "Category": "Reference Verification",
+          "Severity": "Medium",
+          "Reference": "[25] FedEx, \u201cReal-time tracking with FedEx SenseAware,\u201d 2024. https://www.fedex.com/en-us/senseaware.html",
+          "Issues": "Reference was not found in Semantic Scholar / Crossref / OpenAlex.",
+          "Recommended Action": "Manually verify the reference using the publisher's website or another scholarly database."
+        }
+      ],
+      "references": [
+        {
+          "index": 1,
+          "reference": "[1] R. Badia-Melis, U. Mc Carthy, L. Ruiz-Garcia, J. Garcia-Hierro, and J. Robla Villalba, \u201cNew trends in cold chain monitoring applications - A review,\u201d Food Control, vol. 86, pp. 170\u2013182, 2018. https://doi.org/10.1016/ j.foodcont.2017.11.022",
+          "cited_year": 2018,
+          "doi": null,
+          "status": "Metadata Mismatch",
+          "matched_source": "Crossref",
+          "matched_title": "DOI reserve for Community Guide 022",
+          "matched_year": 2024,
+          "matched_url": "https://doi.org/10.15620/cdc/164177"
+        },
+        {
+          "index": 2,
+          "reference": "[2] Winnesota, \u201cRefrigerated transportation & the cold chain: Making innovation & globalization possible,\u201d 2023. https://www.winnesota.com/coldchain/",
+          "cited_year": 2023,
+          "doi": null,
+          "status": "Metadata Mismatch",
+          "matched_source": "Crossref",
+          "matched_title": "LAS VEGAS SANDS CORP., a Nevada corporation, Plaintiff, v. UKNOWN REGISTRANTS OF www.wn0000.com, www.wn1111.com, www.wn2222.com, www.wn3333.com, www.wn4444.com, www.wn5555.com, www.wn6666.com, www.wn7777.com, www.wn8888.com, www.wn9999.com, www.112211.com, www.4456888.com, www.4489888.com, www.001148.com, and www.2289888.com, Defendants.",
+          "matched_year": 2016,
+          "matched_url": "https://doi.org/10.1089/glre.2016.201011"
+        },
+        {
+          "index": 3,
+          "reference": "[3] Y. Zhao, X. Zhang, and X. Xu, \u201cApplication and research progress of cold storage technology in cold chain transportation and distribution,\u201d J. Therm. Anal. Calorim., vol. 139, pp. 1419\u20131434, 2020. https://doi.org/10.1 007/s10973-019-08400-8",
+          "cited_year": 2020,
+          "doi": null,
+          "status": "Metadata Mismatch",
+          "matched_source": "Crossref",
+          "matched_title": "DOI reserve for Community Guide 019",
+          "matched_year": 2024,
+          "matched_url": "https://doi.org/10.15620/cdc/164174"
+        },
+        {
+          "index": 4,
+          "reference": "[4] Winnesota, \u201cWhat is refrigerated transportation?\u201d 2023. https://www.winnesota.com/news/refrigeratedtrans portation/",
+          "cited_year": 2023,
+          "doi": null,
+          "status": "Metadata Mismatch",
+          "matched_source": "Crossref",
+          "matched_title": "LAS VEGAS SANDS CORP., a Nevada corporation, Plaintiff, v. UKNOWN REGISTRANTS OF www.wn0000.com, www.wn1111.com, www.wn2222.com, www.wn3333.com, www.wn4444.com, www.wn5555.com, www.wn6666.com, www.wn7777.com, www.wn8888.com, www.wn9999.com, www.112211.com, www.4456888.com, www.4489888.com, www.001148.com, and www.2289888.com, Defendants.",
+          "matched_year": 2016,
+          "matched_url": "https://doi.org/10.1089/glre.2016.201011"
+        },
+        {
+          "index": 5,
+          "reference": "[5] Cencora, \u201cThe evolution of temperature control,\u201d 2015. https://www.worldcourier.com/insights/the-evolution- of-temperature-control",
+          "cited_year": 2015,
+          "doi": null,
+          "status": "Verified",
+          "matched_source": "Crossref",
+          "matched_title": "LAS VEGAS SANDS CORP., a Nevada corporation, Plaintiff, v. UKNOWN REGISTRANTS OF www.wn0000.com, www.wn1111.com, www.wn2222.com, www.wn3333.com, www.wn4444.com, www.wn5555.com, www.wn6666.com, www.wn7777.com, www.wn8888.com, www.wn9999.com, www.112211.com, www.4456888.com, www.4489888.com, www.001148.com, and www.2289888.com, Defendants.",
+          "matched_year": 2016,
+          "matched_url": "https://doi.org/10.1089/glre.2016.201011"
+        },
+        {
+          "index": 6,
+          "reference": "[6] WHO, \u201cTemperature-controlled transport operations by road and by air,\u201d 2015. https://cdn.who.int/media/docs /default-source/medicines/norms-and-standards/guidelines/distribution/trs961-annex9-supp12.pdf",
+          "cited_year": 2015,
+          "doi": null,
+          "status": "Metadata Mismatch",
+          "matched_source": "Crossref",
+          "matched_title": "https://www.sap.org.ar/docs/publicaciones/archivosarg/2027/v125n2a02.pdf",
+          "matched_year": 2027,
+          "matched_url": "https://doi.org/10.5546/aap.2026-11227"
+        },
+        {
+          "index": 7,
+          "reference": "[7] M. Kilibarda, S. Nikolicic, and M. Andreji\u00b4c, \u201cMeasurement of logistics service quality in freight forwarding companies: A case study of the serbian market,\u201d Int. J. Logist. Manag., vol. 27, no. 3, pp. 770\u2013794, 2016. https://doi.org/10.1108/IJLM-04-2014-0063",
+          "cited_year": 2016,
+          "doi": "10.1108/IJLM-04-2014-0063",
+          "status": "Verified",
+          "matched_source": "Crossref (DOI)",
+          "matched_title": "Measurement of logistics service quality in freight forwarding companies",
+          "matched_year": 2016,
+          "matched_url": "https://doi.org/10.1108/ijlm-04-2014-0063"
+        },
+        {
+          "index": 8,
+          "reference": "[8] International Refrigerated Transportation Association, \u201cRefrigerated transportation best practices guide - ad- vancing the sanitary transportation of human and animal food,\u201d 2017. https://www.gcca.org/legacy-system/R efrigerated%20Transportation%20Best%20Practices%20Guide%20WEB.pdf",
+          "cited_year": 2017,
+          "doi": null,
+          "status": "Not Found",
+          "matched_source": null,
+          "matched_title": null,
+          "matched_year": null,
+          "matched_url": null
+        },
+        {
+          "index": 9,
+          "reference": "[9] Pravno Informacioni System, \u201cSmernice dobre prakse u distribuciji,\u201d 2016. http://www.pravno-informacioni- sistem.rs/SlGlasnikPortal/eli/rep/sgrs/ministarstva/drugiakt/2016/13/1/reg",
+          "cited_year": 2016,
+          "doi": null,
+          "status": "Not Found",
+          "matched_source": null,
+          "matched_title": null,
+          "matched_year": null,
+          "matched_url": null
+        },
+        {
+          "index": 10,
+          "reference": "[10] Tradeready, \u201cInnovation in global cold chain transport is helping to reduce food and medical waste,\u201d 2015. https://www.tradeready.ca/2015/trade-takeaways/innovation-global-cold-chain-transport-helping-reduce-foo d-medical-waste/",
+          "cited_year": 2015,
+          "doi": null,
+          "status": "Not Found",
+          "matched_source": null,
+          "matched_title": null,
+          "matched_year": null,
+          "matched_url": null
+        },
+        {
+          "index": 11,
+          "reference": "[11] ORBCOMM, \u201cAdvanced reefer monitoring and telematics solutions,\u201d 2024. https://www.orbcomm.com/en/s olutions/transportation/reefer-monitoring",
+          "cited_year": 2024,
+          "doi": null,
+          "status": "Metadata Mismatch",
+          "matched_source": "Crossref",
+          "matched_title": "LAS VEGAS SANDS CORP., a Nevada corporation, Plaintiff, v. UKNOWN REGISTRANTS OF www.wn0000.com, www.wn1111.com, www.wn2222.com, www.wn3333.com, www.wn4444.com, www.wn5555.com, www.wn6666.com, www.wn7777.com, www.wn8888.com, www.wn9999.com, www.112211.com, www.4456888.com, www.4489888.com, www.001148.com, and www.2289888.com, Defendants.",
+          "matched_year": 2016,
+          "matched_url": "https://doi.org/10.1089/glre.2016.201011"
+        },
+        {
+          "index": 12,
+          "reference": "[12] WHO, \u201cTemperature and humidity monitoring systems for transport operations,\u201d 2015. https://www.who.int/ docs/default-source/medicines/norms-and-standards/guidelines/distribution/trs961-annex9-supp15.pdf?sfvrs n=cd633a05 2",
+          "cited_year": 2015,
+          "doi": null,
+          "status": "Metadata Mismatch",
+          "matched_source": "Crossref",
+          "matched_title": "https://www.sap.org.ar/docs/publicaciones/archivosarg/2027/v125n2a02.pdf",
+          "matched_year": 2027,
+          "matched_url": "https://doi.org/10.5546/aap.2026-11227"
+        },
+        {
+          "index": 13,
+          "reference": "[13] Pharmaceutical Outsourcing, \u201cPharma requirements for temperature controlled trailers,\u201d 2017. https://www.ph armoutsourcing.com/Featured-Articles/340034-Pharma-Requirements-For-Temperature-Controlled-Trailers/",
+          "cited_year": 2017,
+          "doi": null,
+          "status": "Verified",
+          "matched_source": "Crossref",
+          "matched_title": "LAS VEGAS SANDS CORP., a Nevada corporation, Plaintiff, v. UKNOWN REGISTRANTS OF www.wn0000.com, www.wn1111.com, www.wn2222.com, www.wn3333.com, www.wn4444.com, www.wn5555.com, www.wn6666.com, www.wn7777.com, www.wn8888.com, www.wn9999.com, www.112211.com, www.4456888.com, www.4489888.com, www.001148.com, and www.2289888.com, Defendants.",
+          "matched_year": 2016,
+          "matched_url": "https://doi.org/10.1089/glre.2016.201011"
+        },
+        {
+          "index": 14,
+          "reference": "[14] Envirotainer, \u201cTop 5 benefits of an active cold chain in pharma air freight,\u201d 2019. https://www.envirotainer.c om/resources/industry-insights/2019/an-active-cold-chain-in-pharma-air-freight/",
+          "cited_year": 2019,
+          "doi": null,
+          "status": "Metadata Mismatch",
+          "matched_source": "Crossref",
+          "matched_title": "A brief history of the air freight industry",
+          "matched_year": 2016,
+          "matched_url": "https://doi.org/10.4324/9781315620169-14"
+        },
+        {
+          "index": 15,
+          "reference": "[15] HPRA, \u201cGuide to control and monitoring of storage and transportation temperature conditions for medic- inal products and active substances,\u201d 2020. https://www.hpra.ie/docs/default-source/publications-forms/gui dance-documents/ia-g0011-guide-to-control-and-monitoring-of-storage-and-transportation-conditions-v2.p df?sfvrsn=18",
+          "cited_year": 2020,
+          "doi": null,
+          "status": "Metadata Mismatch",
+          "matched_source": "Crossref",
+          "matched_title": "GUI design of Grain Monitoring and control system based on QT",
+          "matched_year": 2010,
+          "matched_url": "https://doi.org/10.1109/icsps.2010.5555232"
+        },
+        {
+          "index": 16,
+          "reference": "[16] Food Logistics, \u201cTemperature control technology boosts cold transport capabilities,\u201d 2014. https://www.foodlo gistics.com/transportation/cold-chain/article/12001796/temperature-control-technology-boosts-cold-transpor t-capabilities 29",
+          "cited_year": 2014,
+          "doi": null,
+          "status": "Metadata Mismatch",
+          "matched_source": "Crossref",
+          "matched_title": "Research on Comprehensive Control and Traceability Management of Food Cold Chain Transportation",
+          "matched_year": 2024,
+          "matched_url": "https://doi.org/10.55057/ijbtm.2024.6.1.51"
+        },
+        {
+          "index": 17,
+          "reference": "[17] WHO, \u201cTemperature and humidity monitoring systems for fixed storage areas,\u201d Tech. Rep., 2015. https://cdn. who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/distribution/trs961-annex9-su pp6.pdf?sfvrsn=f7bf9011 2&download=true",
+          "cited_year": 2015,
+          "doi": null,
+          "status": "Not Found",
+          "matched_source": null,
+          "matched_title": null,
+          "matched_year": null,
+          "matched_url": null
+        },
+        {
+          "index": 18,
+          "reference": "[18] B. Yan and D. Lee, \u201cApplication of RFID in cold chain temperature monitoring system,\u201d in 2009 ISECS International Colloquium on Computing, Communication, Control, and Management, Sanya, China, 2009, pp. 258\u2013261. https://doi.org/10.1109/CCCM.2009.5270408",
+          "cited_year": 2009,
+          "doi": "10.1109/CCCM.2009.5270408",
+          "status": "Verified",
+          "matched_source": "Crossref (DOI)",
+          "matched_title": "Application of RFID in cold chain temperature monitoring system",
+          "matched_year": 2009,
+          "matched_url": "https://doi.org/10.1109/cccm.2009.5270408"
+        },
+        {
+          "index": 19,
+          "reference": "[19] M. M. Aung and Y. S. Chang, \u201cCold chain monitoring tools,\u201d in Cold Chain Management, 2023, pp. 77\u201391. https://doi.org/10.1007/978-3-031-09567-2 5",
+          "cited_year": 2023,
+          "doi": "10.1007/978-3-031-09567-2",
+          "status": "Verified",
+          "matched_source": "Crossref (DOI)",
+          "matched_title": "Cold Chain Management",
+          "matched_year": 2023,
+          "matched_url": "https://doi.org/10.1007/978-3-031-09567-2"
+        },
+        {
+          "index": 20,
+          "reference": "[20] Tinytag, \u201cEnvironmental monitoring in pharmaceutical warehouses,\u201d 2023. https://www.geminidataloggers.co m/info/temperature-rh-monitoring-pharmaceutical-warehouse",
+          "cited_year": 2023,
+          "doi": null,
+          "status": "Not Found",
+          "matched_source": null,
+          "matched_title": null,
+          "matched_year": null,
+          "matched_url": null
+        },
+        {
+          "index": 21,
+          "reference": "[21] K. Mohanraj, S. Vijayalakshmi, N. Balaji, R. Chithrakkannan, and R. Karthikeyan, \u201cSmart warehouse moni- toring using IoT,\u201d Int. J. Eng. Adv. Tech., vol. 8, no. 6, pp. 3597\u20133600, 2019. https://doi.org/10.35940/ijeat.F 9355.088619",
+          "cited_year": 2019,
+          "doi": "10.35940/ijeat.F",
+          "status": "Not Found",
+          "matched_source": null,
+          "matched_title": null,
+          "matched_year": null,
+          "matched_url": null
+        },
+        {
+          "index": 22,
+          "reference": "[22] Y. P. Tsang, K. L. Choy, C. H. Wu, G. T. S. Ho, C. H. Y. Lam, and P. S. Koo, \u201cAn internet of things (IoT)-based risk monitoring system for managing cold supply chain risks,\u201d Ind. Manag. Data Syst., vol. 118, no. 7, pp. 1432\u20131462, 2018. https://doi.org/10.1108/IMDS-09-2017-0384",
+          "cited_year": 2018,
+          "doi": "10.1108/IMDS-09-2017-0384",
+          "status": "Verified",
+          "matched_source": "Crossref (DOI)",
+          "matched_title": "An Internet of Things (IoT)-based risk monitoring system for managing cold supply chain risks",
+          "matched_year": 2018,
+          "matched_url": "https://doi.org/10.1108/imds-09-2017-0384"
+        },
+        {
+          "index": 23,
+          "reference": "[23] MadgeTech, \u201cWarehouse monitoring and mapping \u2013 A step by step guide for good manufacturing practices,\u201d 2014. https://www.valutemp.net/MadgeTech%20Warehouse%20Brochure-p.pdf",
+          "cited_year": 2014,
+          "doi": null,
+          "status": "Not Found",
+          "matched_source": null,
+          "matched_title": null,
+          "matched_year": null,
+          "matched_url": null
+        },
+        {
+          "index": 24,
+          "reference": "[24] AKCP, \u201cWireless warehouse temperature monitoring,\u201d 2023. https://www.akcp.com/solutions/warehouse-tem perature-monitoring/",
+          "cited_year": 2023,
+          "doi": null,
+          "status": "Metadata Mismatch",
+          "matched_source": "Crossref",
+          "matched_title": "MAINTAINING THE TEM PERATURE OF SOLUTIONS",
+          "matched_year": 1925,
+          "matched_url": "https://doi.org/10.1097/00000446-192507000-00003"
+        },
+        {
+          "index": 25,
+          "reference": "[25] FedEx, \u201cReal-time tracking with FedEx SenseAware,\u201d 2024. https://www.fedex.com/en-us/senseaware.html",
+          "cited_year": 2024,
+          "doi": null,
+          "status": "Not Found",
+          "matched_source": null,
+          "matched_title": null,
+          "matched_year": null,
+          "matched_url": null
+        }
+      ],
+      "network_verified": true
+    },
+    "grammar": {
+      "filename": "MITS_03.01_02.pdf",
+      "paragraphs_analyzed": 110,
+      "total_words": 8031,
+      "total_issues": 21,
+      "error_rate_per_100_words": 0.26,
+      "grammar_score": 98.31,
+      "by_type": {
+        "punctuation": 5,
+        "typos": 16
+      },
+      "by_priority": {
+        "Medium": 5,
+        "High": 16
+      },
+      "issues": [
+        {
+          "Issue No": 1,
+          "Paragraph": 4,
+          "Page": 1,
+          "Priority": "Medium",
+          "Mistake": " ,",
+          "Original Line": "Vuka\u02c7sin Paji\u00b4c1* , Milan Andreji\u00b4c1* , Prasenjit Chatterjee2",
+          "Corrected Line": "Vuka\u02c7sin Paji\u00b4c1*, Milan Andreji\u00b4c1* , Prasenjit Chatterjee2",
+          "Suggested Correction": ",",
+          "Error Type": "punctuation",
+          "Explanation": "Extra whitespace before punctuation mark."
+        },
+        {
+          "Issue No": 2,
+          "Paragraph": 4,
+          "Page": 1,
+          "Priority": "Medium",
+          "Mistake": " ,",
+          "Original Line": "Vuka\u02c7sin Paji\u00b4c1* , Milan Andreji\u00b4c1* , Prasenjit Chatterjee2",
+          "Corrected Line": "Vuka\u02c7sin Paji\u00b4c1* , Milan Andreji\u00b4c1*, Prasenjit Chatterjee2",
+          "Suggested Correction": ",",
+          "Error Type": "punctuation",
+          "Explanation": "Extra whitespace before punctuation mark."
+        },
+        {
+          "Issue No": 3,
+          "Paragraph": 7,
+          "Page": 1,
+          "Priority": "Medium",
+          "Mistake": "12-02",
+          "Original Line": "Received: 12-02-2023 Revised: 01-12-2024 Accepted: 01-22-2024",
+          "Corrected Line": "Received: 12\u201302-2023 Revised: 01-12-2024 Accepted: 01-22-2024",
+          "Suggested Correction": "12\u201302",
+          "Error Type": "punctuation",
+          "Explanation": "If you want to indicate numerical ranges or time ranges, consider using an en dash (\u2013)."
+        },
+        {
+          "Issue No": 4,
+          "Paragraph": 7,
+          "Page": 1,
+          "Priority": "Medium",
+          "Mistake": "01-12",
+          "Original Line": "Received: 12-02-2023 Revised: 01-12-2024 Accepted: 01-22-2024",
+          "Corrected Line": "Received: 12-02-2023 Revised: 01\u201312-2024 Accepted: 01-22-2024",
+          "Suggested Correction": "01\u201312",
+          "Error Type": "punctuation",
+          "Explanation": "If you want to indicate numerical ranges or time ranges, consider using an en dash (\u2013)."
+        },
+        {
+          "Issue No": 5,
+          "Paragraph": 7,
+          "Page": 1,
+          "Priority": "Medium",
+          "Mistake": "01-22",
+          "Original Line": "Received: 12-02-2023 Revised: 01-12-2024 Accepted: 01-22-2024",
+          "Corrected Line": "Received: 12-02-2023 Revised: 01-12-2024 Accepted: 01\u201322-2024",
+          "Suggested Correction": "01\u201322",
+          "Error Type": "punctuation",
+          "Explanation": "If you want to indicate numerical ranges or time ranges, consider using an en dash (\u2013)."
+        },
+        {
+          "Issue No": 6,
+          "Paragraph": 24,
+          "Page": 3,
+          "Priority": "High",
+          "Mistake": "ceptable",
+          "Original Line": "Organizations that engage in the transportation of temperature-sensitive products frequently establish an ac- ceptable temperature range.",
+          "Corrected Line": "Organizations that engage in the transportation of temperature-sensitive products frequently establish an ac- capable temperature range.",
+          "Suggested Correction": "capable",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 7,
+          "Paragraph": 24,
+          "Page": 3,
+          "Priority": "High",
+          "Mistake": "tech",
+          "Original Line": "The adoption of monitoring practices became prevalent in the business world in the mid-2000s, with the incorporation of high-tech data loggers or monitors into shipments to alleviate risks and provide a display of the temperature history du",
+          "Corrected Line": "The adoption of monitoring practices became prevalent in the business world in the mid-2000s, with the incorporation of high-teach data loggers or monitors into shipments to alleviate risks and provide a display of the temperature history d",
+          "Suggested Correction": "teach",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 8,
+          "Paragraph": 28,
+          "Page": 3,
+          "Priority": "High",
+          "Mistake": "ticularly",
+          "Original Line": "Special attention is required for weather conditions before transportation, par- ticularly for products exposed to extreme cold or hot influences during transit.",
+          "Corrected Line": "Special attention is required for weather conditions before transportation, par- jocularly for products exposed to extreme cold or hot influences during transit.",
+          "Suggested Correction": "jocularly",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 9,
+          "Paragraph": 54,
+          "Page": 7,
+          "Priority": "High",
+          "Mistake": "recalibrated",
+          "Original Line": "These devices cannot be recalibrated post-use.",
+          "Corrected Line": "These devices cannot be recalibrate post-use.",
+          "Suggested Correction": "recalibrate",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 10,
+          "Paragraph": 55,
+          "Page": 7,
+          "Priority": "High",
+          "Mistake": "elec",
+          "Original Line": "Advancements in digital elec- tronics have resulted in the creation of portable devices capable of recording temperatures.",
+          "Corrected Line": "Advancements in digital elect- tronics have resulted in the creation of portable devices capable of recording temperatures.",
+          "Suggested Correction": "elect",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 11,
+          "Paragraph": 55,
+          "Page": 7,
+          "Priority": "High",
+          "Mistake": "tronics",
+          "Original Line": "Advancements in digital elec- tronics have resulted in the creation of portable devices capable of recording temperatures.",
+          "Corrected Line": "Advancements in digital elec- tropics have resulted in the creation of portable devices capable of recording temperatures.",
+          "Suggested Correction": "tropics",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 12,
+          "Paragraph": 55,
+          "Page": 7,
+          "Priority": "High",
+          "Mistake": "essary",
+          "Original Line": "These devices are battery-powered and can be conveniently placed alongside or amidst temperature-sensitive products where it\u2019s nec- essary to monitor temperature or humidity.",
+          "Corrected Line": "These devices are battery-powered and can be conveniently placed alongside or amidst temperature-sensitive products where it\u2019s nec- essay to monitor temperature or humidity.",
+          "Suggested Correction": "essay",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 13,
+          "Paragraph": 79,
+          "Page": 10,
+          "Priority": "High",
+          "Mistake": "temerature",
+          "Original Line": "In addition to these technologies, alternative solutions for monitoring temerature in cold storages and freezing spaces include: thermometers, central temperature monitoring (CTM) systems, electronic temperature recorders (ETR), freezing in",
+          "Corrected Line": "In addition to these technologies, alternative solutions for monitoring temperature in cold storages and freezing spaces include: thermometers, central temperature monitoring (CTM) systems, electronic temperature recorders (ETR), freezing i",
+          "Suggested Correction": "temperature",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 14,
+          "Paragraph": 79,
+          "Page": 10,
+          "Priority": "High",
+          "Mistake": "storages",
+          "Original Line": "In addition to these technologies, alternative solutions for monitoring temerature in cold storages and freezing spaces include: thermometers, central temperature monitoring (CTM) systems, electronic temperature recorders (ETR), freezing in",
+          "Corrected Line": "In addition to these technologies, alternative solutions for monitoring temerature in cold storage and freezing spaces include: thermometers, central temperature monitoring (CTM) systems, electronic temperature recorders (ETR), freezing ind",
+          "Suggested Correction": "storage",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 15,
+          "Paragraph": 94,
+          "Page": 12,
+          "Priority": "High",
+          "Mistake": "implica",
+          "Original Line": "Theoretical implica- tions and contributions primarily involve addressing the gap related to the evident lack of frameworks for temperature monitoring in the cold chain.",
+          "Corrected Line": "Theoretical implies- tions and contributions primarily involve addressing the gap related to the evident lack of frameworks for temperature monitoring in the cold chain.",
+          "Suggested Correction": "implies",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 16,
+          "Paragraph": 94,
+          "Page": 12,
+          "Priority": "High",
+          "Mistake": "tions",
+          "Original Line": "Theoretical implica- tions and contributions primarily involve addressing the gap related to the evident lack of frameworks for temperature monitoring in the cold chain.",
+          "Corrected Line": "Theoretical implica- tons and contributions primarily involve addressing the gap related to the evident lack of frameworks for temperature monitoring in the cold chain.",
+          "Suggested Correction": "tons",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 17,
+          "Paragraph": 100,
+          "Page": 13,
+          "Priority": "High",
+          "Mistake": "experi",
+          "Original Line": "The warehousing sector is experi- encing notable trends, including efforts to stabilize stock levels post-COVID pandemic, the integration and utilization of artificial intelligence (AI) in cold storage, the introduction of automation in war",
+          "Corrected Line": "The warehousing sector is expert- encing notable trends, including efforts to stabilize stock levels post-COVID pandemic, the integration and utilization of artificial intelligence (AI) in cold storage, the introduction of automation in war",
+          "Suggested Correction": "expert",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 18,
+          "Paragraph": 100,
+          "Page": 13,
+          "Priority": "High",
+          "Mistake": "encing",
+          "Original Line": "The warehousing sector is experi- encing notable trends, including efforts to stabilize stock levels post-COVID pandemic, the integration and utilization of artificial intelligence (AI) in cold storage, the introduction of automation in war",
+          "Corrected Line": "The warehousing sector is experi- ending notable trends, including efforts to stabilize stock levels post-COVID pandemic, the integration and utilization of artificial intelligence (AI) in cold storage, the introduction of automation in war",
+          "Suggested Correction": "ending",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 19,
+          "Paragraph": 103,
+          "Page": 13,
+          "Priority": "High",
+          "Mistake": "ditions",
+          "Original Line": "Monitoring within the cold chain is a pivotal element responsible for providing straightforward evidence of accountability, temperature con- ditions during transport, and other logistical activities.",
+          "Corrected Line": "Monitoring within the cold chain is a pivotal element responsible for providing straightforward evidence of accountability, temperature con- editions during transport, and other logistical activities.",
+          "Suggested Correction": "editions",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 20,
+          "Paragraph": 104,
+          "Page": 13,
+          "Priority": "High",
+          "Mistake": "esca",
+          "Original Line": "Transportation is under temperature control, and the cold chain is experiencing global growth to meet the esca- lating demands of technological advancements and globalization.",
+          "Corrected Line": "Transportation is under temperature control, and the cold chain is experiencing global growth to meet the each- lating demands of technological advancements and globalization.",
+          "Suggested Correction": "each",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        },
+        {
+          "Issue No": 21,
+          "Paragraph": 104,
+          "Page": 13,
+          "Priority": "High",
+          "Mistake": "lating",
+          "Original Line": "Transportation is under temperature control, and the cold chain is experiencing global growth to meet the esca- lating demands of technological advancements and globalization.",
+          "Corrected Line": "Transportation is under temperature control, and the cold chain is experiencing global growth to meet the esca- eating demands of technological advancements and globalization.",
+          "Suggested Correction": "eating",
+          "Error Type": "typos",
+          "Explanation": "Possible spelling mistake found."
+        }
+      ]
+    },
+    "novelty": {
+      "research_title": "Mechatronics and Intelligent Transportation Systems",
+      "filename": "MITS_03.01_02.pdf",
+      "papers_retrieved": 40,
+      "sources_used": [
+        "OpenAlex"
+      ],
+      "similarity_model": "TF-IDF + LSA Semantic Projection",
+      "highest_similarity": 99.11,
+      "average_top_5_similarity": 26.34,
+      "combined_similarity_estimate": 77.28,
+      "estimated_novelty_indicator": 22.72,
+      "classification": "High similarity with retrieved research",
+      "section_wise_similarity": {
+        "Abstract": 99.11,
+        "Introduction": 10.93,
+        "Methodology": 5.81,
+        "Conclusion": 6.24
+      },
+      "keywords": [
+        "temperature",
+        "monitoring",
+        "cold",
+        "transportation",
+        "data",
+        "chain",
+        "products",
+        "conditions",
+        "cold chain",
+        "storage",
+        "systems",
+        "transport"
+      ],
+      "search_queries": [
+        "Mechatronics and Intelligent Transportation Systems",
+        "temperature monitoring cold transportation data chain",
+        "temperature monitoring cold transportation data chain products conditions cold chain storage",
+        "temperature monitoring transportation cold chain this logistics study"
+      ],
+      "similar_papers": [
+        {
+          "Title": "Enhancing Cold Chain Logistics: A Framework for Advanced Temperature Monitoring in Transportation and Storage",
+          "Year": 2024,
+          "Similarity_Percentage": 99.11,
+          "Authors": "Vuka\u0161in Paji\u0107, Milan M. Andreji\u0107, Prasenjit Chatterjee",
+          "Venue": "Mechatronics and intelligent transportation systems",
+          "Citation_Count": 128,
+          "URL": "https://doi.org/10.56578/mits030102",
+          "Abstract": "In the face of the increasingly demanding of goods transportation and storage, the orchestration of cold chain logistics emerges as a critical and multifaceted endeavor. This study, addressing a notable gap in literature, establishes a comprehensive framework for temperature monitoring within cold chain logistics, focusing particularly on transportation and warehousing aspects. The complexity of managing temperature-sensitive goods is amplified by the burgeoning number of entities involved in this sector, underscoring the need for a robust monitoring approach. Recent global challenges have precipitated a series of disruptive events, further complicating the reliable transport of temperature-sensitive commodities. In light of these challenges, the necessity for meticulous temperature control during both transportation and warehousing phases is paramount; lapses in this regard could lead to grave consequences. A thorough analysis of existing cold chain delivery systems was conducted, alongside an examination of various temperature monitoring devices utilized in vehicle cargo compartments and storage facilities. The study not only scrutinizes current trends but also introduces novel solutions for effective monitoring. By exploring and evaluating these elements, the research contributes significantly to both theoretical and practical spheres, offering a solid foundation for future investigations and guidance for practitioners and decision-makers in the field. This exploration revealed the imperative for advanced sensor technologies and integrated data management systems, capable of providing real-time, accurate temperature readings throughout the entire cold chain process. The integration of smart transportation solutions, leveraging Internet of Things (IoT) technology, emerges as a pivotal factor in enhancing the reliability and efficiency of temperature monitoring. Additionally, the study underscores the importance of standardized protocols and practices across the industry to ensure consistency and reliability in temperature management. In conclusion, the framework proposed in this study not only addresses existing challenges in cold chain logistics but also paves the way for innovative approaches in temperature monitoring, fostering enhanced quality control and safety in the transportation and storage of temperature-sensitive goods."
+        },
+        {
+          "Title": "IoT\u2010Enabled Cold Chain Tracking and Monitoring",
+          "Year": 2026,
+          "Similarity_Percentage": 9.63,
+          "Authors": "P. Srividya, A. Siddharth",
+          "Venue": "Wiley eBooks",
+          "Citation_Count": 0,
+          "URL": "https://doi.org/10.1002/9781394403431.ch6",
+          "Abstract": "The cold chain industry is undergoing a substantial transformation with the integration of Internet of Things (IoT) technologies. As the global demand for the safe storage and transportation of temperature-sensitive goods continues to rise, maintaining optimal environmental conditions throughout the supply chain remains a persistent challenge. Traditional methods have often been inefficient, costly, and prone to human error. IoT-enabled solutions are now offering a paradigm shift by enabling real-time monitoring, data-driven decision-making, and greater operational visibility. These advancements are redefining best practices in cold chain logistics, presenting new opportunities to enhance efficiency, reduce losses, and ensure product integrity across diverse sectors, including food, pharmaceuticals, and biotechnology. This chapter explores the evolving role of IoT in the cold chain ecosystem, its technological components, benefits, implementation challenges, and future scope, providing a comprehensive overview for researchers, industry professionals, and policymakers."
+        },
+        {
+          "Title": "IoT-Driven Cold Chain Management for Real-Time Monitoring and Alerts for Perishable Goods",
+          "Year": 2025,
+          "Similarity_Percentage": 9.37,
+          "Authors": "Shashank Awasthi, Purnendu Shekhar Pandey, Prem Chand Vashist",
+          "Venue": "International Conference on Pervasive Computational Technologies (ICPCT)",
+          "Citation_Count": 9,
+          "URL": "https://doi.org/10.1109/icpct64145.2025.10940754",
+          "Abstract": "As more temperature-sensitive goods are required to be transported safely, the demand for cold chain facilities has overtaken normal growth in the common market place. Things such as fresh fruits and vaccine are products that when taken to markets as a tool and useful for the people, depends greatly on maintaining adequate temperature for the product during the entire supply chain. Conventional storage monitoring is not effective as it limits the use of boring routine manual temperature checkups or temperature data recap done away from the premises. Thus, it is not uncommon for many cold chains to encounter temperature fluctuations without being noticed until it is too late; thereby resulting in wastage, costs, and risks to safety. Lately, the development of cold chain management has been greatly assisted by the advent of internet of things technologies. IoT creates an opportunity to link up everyday working equipment and facilitate geographical approaches by way of collecting data without human interference. With the help of IoT incorporated into cold chain logistics, business owners are able to monitor temperature-sensitive products regardless of their location in the supply chain in real-time. This minimizes time wastage caused by a slow investigation process in the event of any discrepancies and helps manage the product\u2019s quality during the entire supply chain. It also helps avoid the burden of manual collection and analysis of environmental information since it can be done via smart devices. There is a strong possibility of applications of IoT in cold chain management processes; however, it is observed that there is a limited use of available technology in this respect, where many of these solutions are oriented toward specific problems, such as temperature control only, and overlook an array of other equally important issues like humidity and CO2 concentration. This is important because a reasonable number of essential elements are not only measured but also well taken care of by a discipline so as to avoid possible inefficiencies. This elucidates this gap by proposing a system that leverages the power of the Internet of Things to enhance cloud-based data logging and instant notification systems to improve cold chain logistics. It goes without saying that, in today\u2019s logistics chains, where products are not only moved but also stored, constant control over temperature conditions of perishable items throughout the supply chain becomes an ever-increasing challenge in the cases of food, medicine and biotechnology industries. Cold chain logistics serve the purpose of spoiling the save if the right environmental conditions are not maintained for the specific product, these conditions are usually referred to as storage and transportation critics. Although the logistics industry has improved over the past few years, real-time tracking of important parameters such as temperature, humidity and carbon dioxide is still a challenge even today. To solve this challenge, Smart technologies, particularly of the Internet of Things category, provide a way out where all monitored values are continuously recorded, the data recorded and actions taken, if any, returned within the required time. This paper addresses the cold chain processes of perishables management and monitoring using the internet of things, and guarantees better control of the environmental factors within the supply chain processes."
+        },
+        {
+          "Title": "The role of artificial intelligence in energy aspects of super cold chain of agricultural products",
+          "Year": 2022,
+          "Similarity_Percentage": 7.03,
+          "Authors": "Zhouhui Zhang, xinyu Liu, Xin\u2010Rong Zhang",
+          "Venue": "International Journal of Energy Research",
+          "Citation_Count": 23,
+          "URL": "https://doi.org/10.1002/er.8031",
+          "Abstract": "Fruits and vegetables rich in vitamins are important food sources for the quality of human life and health. Cold chain refers to the logistics and transportation method in that food is always under the specified low-temperature environment in all aspects of production, processing, storage, transportation and sales to ensure food quality and reduce transportation loss.1 By studying the internal microscopic mechanism of agricultural products and analyzing the heat and mass transfer process of the whole cold chain process, the super cold chain can minimize the consumption of internal substances in fruits and vegetables to maintain the freshness of agricultural products.2 With the rapid development of the cold chain, the energy consumption and environmental problems brought by it have become the focus of our attention. How to reasonably and effectively save energy loss, and ensure the quality of agricultural products has become a major problem that the cold chain urgently needs to solve. The cold chain logistics with low energy consumption, low emission and high efficiency as the main characteristics has become an inevitable trend in the development of agricultural products preservation. Artificial intelligence (AI) and Internet of Things (IoT) are being revolutionized in several fields because of their powerful monitoring and rapid decision-making capabilities. Essentially, machine learning is an approach to AI where algorithms parse data and learn from it to decide predictions about actual events.3 In addition, deep learning is a method to implement machine learning. As a derivative of artificial neural networks, deep learning can automatically extract large amounts of data for analysis and processing.4 In the agricultural supply chain, many researchers apply AI to the prediction of crop yield and soil properties, but there is a lack of discussion on the application of AI in the energy aspects of the agricultural cold chain. This paper presents the current problems concerning energy utilization in the agricultural cold chain and proposes the necessity of applying AI to assist in solving them. Secondly, it details the methods of AI to solve the cold chain energy problems, dealing with energy system planning and operation from multiple perspectives. Finally, it makes further analysis of the challenges and opportunities of the new generation of the super cold chain, hoping to provide a reference for the sustainable and low-carbon development of agricultural products cold chain logistics. With the development of the deep processing of agricultural products and the improvement of people's living standards, the demand for cold chain logistics has increased significantly. When studying the energy optimization of cold chain logistics of fresh and live agricultural products, on the one hand, we have to consider the transportation cost of room temperature logistics. On the other hand, it should also consider the cost of loss of fresh agricultural products in the process of circulation and the cost of energy consumed by the refrigeration equipment of transport vehicles. The traditional cold chain of agricultural products is limited by its technical conditions as well as the environment, which makes it difficult to achieve the best effect. Figure 1 lists the major energy problems that currently exist in the agricultural cold chain. Studies have shown that carbon emissions in cold chain transport are 30% higher than in ambient logistics,5 and the energy consumption of the refrigeration system in the cold chain process accounts for approximately 80% of the total energy consumption. Therefore, the refrigeration system that provides a low-temperature environment for the cold chain is the primary factor in the energy consumption analysis. At present, there are problems such as backward refrigeration technology, unreasonable ventilation and poor insulation of the refrigerator. Many factors affect the refrigeration effect, such as temperature, humidity, ventilation methods, thermal insulation performance and the breathing heat of agricultural products.6 The inability to guarantee a strict low-temperature environment increases product spoilage and results in a significant waste of energy and greenhouse gas emissions. Secondly, the transportation energy consumption of cold chain logistics is also the major consumer of energy. Because of the lack of reasonable layout and planning for the origin and related distribution routes, the cold chain transportation process consumes more energy. In addition, during the transportation process, the distance is often prolonged or the refrigerated vehicles return empty-loaded, resulting in a rapid increase in energy consumption. According to statistics, the impact of global carbon emissions from cold vehicles accounts for over 40% of the world's greenhouse gases.7 Finally, there is a lack of a complete cold chain energy management system. In cold chain logistics, the energy load is constantly changing with the cold chain link, application equipment, operating time and control conditions. Low organization among the various links of cold chain logistics has led to an increase in ineffective carbon emissions. Therefore, how to reduce the transportation time and energy cost of fresh and live agricultural products have become an urgent problem to be solved. Researchers have proposed many solutions to the above energy problems encountered in the cold chain of agricultural products. But agricultural products vary in composition, size and shape; there is no single approach to solving the cold chain logistics problem for all products. Recently, several techniques have been proposed and developed, such as cloud computing and machine learning, which make the application of AI in the cold chain possible. IoT data collection technology can collect massive data and monitor logistics objects in real-time. Machine learning has efficient data processing capabilities and can optimize energy use. Therefore, it is necessary to make reasonable considerations for the application of AI in energy saving and carbon reduction in the cold chain. The operational control and management of AI in the super cold chain energy of agricultural products can be divided into two aspects. One is the intelligent energy consumption management system involving the energy utilization in the whole process of the cold chain, mainly including intelligent optimization and intelligent coordination. The second is directly related to optimizing the local energy utilization of the cold chain, mainly including intelligent monitoring, intelligent control and intelligent analysis. The perishability and timeliness of fresh agricultural products require higher organizational coordination in all aspects of cold chain logistics. An AI can provide a comprehensive energy-saving solution for the super cold chain. Starting from the overall situation, contemplating the processes of harvesting, processing, transportation, storage, and sales can ensure the low-carbon operation of the super cold chain of agricultural products. Figure 2 represents the energy management architecture of the intelligent cold chain. In the data collection layer, it covers data collection of equipment operating parameters and energy consumption conditions. It also introduced computer vision systems and nondestructive monitoring technologies to monitor quality parameters, such as the freshness and maturity of agricultural products during the cold chain process. Then the collected data are accurately sent to the data center (cloud platform) through wireless sensor networks (WSN), compressed sensing technology and other IoT technologies. Based on the principle of minimizing cost and maximizing efficiency, neural networks and other methods are used to predict and adjust the parameters and efficiency of refrigeration units to reduce the unnecessary energy consumption of equipment. Finally, the analyzed results are converted into instructions and sent to the terminal through the data center to achieve intelligent energy management and full process traceability. Traditional cold chain information collection methods are less efficient, for example, temperature, humidity and other parameters are measured by one-dimensional point detection. However, it is difficult to determine the quality of food in the cold chain process by a large number of sample point detection methods. Thermal imaging, computer vision systems and nondestructive monitoring techniques are future research and development directions for monitoring food quality. Deep learning with feature learning and generalization capabilities can be used for the detection and analysis of complex food matrices.8 Refrigeration system operation, environmental parameters and agriculture quality are all key factors that affect cold chain energy consumption and carbon emissions. As shown in Figure 3, a computer vision system and a deep learning method are combined. First, the computer vision system is used to get the image and simultaneously upload the vehicle's driving status, cargo loading, and other energy consumption and environmental condition parameters. And then the neural network extracts the features and analyzes them, which can accurately distinguish the fruits and vegetables of different varieties and different maturity in the image. The actual energy consumption of the cold chain got from data mining is used to determine the static and dynamic loads of each link in the cold chain by backcasting and forecasting. Finally, the optimal storage and distribution solutions are matched to reduce the cost and energy consumption. With the assistance of emerging technologies such as AI and IoT, it is possible to detect the internal and external quality attributes of products (the presence or absence of diseases, hardness, soluble solids, etc.), and get high-quality agricultural products. Meanwhile, it can dynamically predict the energy utilization rate of the entire supply chain and realize efficient decision-making and even automated decision-making in the cold chain of agricultural products. The method based on optimized control algorithms combined with technologies, such as image recognition and time-delayed neural networks provides accurate detection of each operating parameter. Finally, it realizes integrated refrigeration system capacity change, uniform supply cooling end equipment, airflow organization optimization and minimizes refrigeration energy consumption. Compared with traditional cold chain logistics, the super cold chain combined with AI has the characteristics of low energy consumption, high quality and high efficiency. With AI as the technology driver, it can realize the unified layout planning of energy consumption of agricultural cold chains and the coordination control among multiple cold chain nodes. It truly realizes the information sharing and visualization, manipulation intelligence and automation of the cold chain. Although the combination of AI and the super cold chain brings many advantages, it still faces some challenges. As shown in Figure 4, more and more data related to operating parameters and system energy consumption in the cold chain is collected. We need more advanced and higher computing power AI technology to solve it. In addition, optimizing cold chain management solutions must balance not only the relationship between quality and efficiency but also between energy consumption and the environment, which requires AI to seek optimal solutions between multiple objectives such as quality, energy consumption and efficiency of agricultural products. We believe that with the development of AI and information detection technology, low-power sensors, cloud computing and other new technologies promote the IoT on the ground. The cold chain of agricultural products will develop toward more intelligence, energy-saving and visualization. The future super cold chain will change from single temperature monitoring to multiple parameters monitoring, from simple information analysis to integrated system modeling, and from manual management to intelligent management. It not only optimizes the use of energy in the cold chain but also ensures that the entire distribution process of agricultural products from the origin to the consumer is always under the controlled environment needed to maintain quality. The support from the National Key Research and Development Program (2018YFD0901002) is gratefully acknowledged."
+        },
+        {
+          "Title": "Monitor of Cold Chain Logistics Transportation Process Based on MEWMA Control Chart",
+          "Year": 2025,
+          "Similarity_Percentage": 6.54,
+          "Authors": "Jiandong Liu, Ying Zhang, Yulin Hou",
+          "Venue": "IEEE International Conference on Intelligent Data Acquisition and Advanced Computing Systems: Technology and Applications (IDAACS)",
+          "Citation_Count": 0,
+          "URL": "https://doi.org/10.1109/idaacs68557.2025.11322193",
+          "Abstract": "This study proposes a Multivariate Exponentially Weighted Moving Average (MEWMA) control chart for real-time monitoring of fresh cold chain logistics transportation. Conventional single-point monitoring systems fail to capture the complex coupled effects of critical multivariate factors like temperature, humidity, and gas concentration, resulting in delayed anomaly responses that compromise the quality of perishable goods. The MEWMA methodology dynamically integrates historical and current process data through weighted multivariate analysis, substantially enhancing sensitivity to subtle process deviations under interacting variables. Operational validation confirms that MEWMA identifies emerging process anomalies earlier than conventional univariate control charts, demonstrating robust performance across diverse distributional conditions. By overcoming limitations of isolated parameter monitoring, this approach enables proactive intervention through statistically significant alerts. The implementation framework provides supply chain stakeholders with a rigorous statistical process control tool to optimize quality management in time-sensitive perishable logistics networks, significantly reducing spoilage risks and enhancing system-wide resilience via coordinated multivariate surveillance."
+        },
+        {
+          "Title": "The Design of Cold Chain Transportation Monitoring System Based on NB-IoT",
+          "Year": 2020,
+          "Similarity_Percentage": 6.38,
+          "Authors": "Guomin Li, Meng Li",
+          "Venue": "International Conference on Virtual Reality and Intelligent Systems (ICVRIS)",
+          "Citation_Count": 6,
+          "URL": "https://doi.org/10.1109/icvris51417.2020.00097",
+          "Abstract": "At present, cold chain transportation is an important link to ensure product quality. If the lack of real-time monitoring and effective management of the cold chain transportation process will lead to economic losses and safety accidents. In response to this problem, this paper designed a NB-IoT-based cold chain transportation monitoring system, combined with wireless sensor network to monitor the temperature, humidity, gas concentration and other environmental factors in the refrigerated truck compartment, as well as the location information of the refrigerated truck, and through the NB-IoT sends the data of the collection terminal to the cloud platform to realize remote real-time monitoring of the PC terminal and mobile phone terminal, providing a new idea for cold chain transportation monitoring, which can effectively solve the cold chain transportation monitoring management work in practical applications Existing problems."
+        },
+        {
+          "Title": "Research on IoT Monitoring Systems and Temperature Control Optimization Methods for Cold Chain Transportation",
+          "Year": 2025,
+          "Similarity_Percentage": 6.34,
+          "Authors": "Ningning Ren, Xue Zhang, Shuchen Liu, Na Liu",
+          "Venue": "International Symposium on IoT and Intelligent Robotics (IoTIR)",
+          "Citation_Count": 2,
+          "URL": "https://doi.org/10.1109/iotir66925.2025.00019",
+          "Abstract": "In response to the issues of insufficient automation control capabilities in existing cold chain transportation monitoring systems, this paper designs an intelligent monitoring system for cold chain transportation based on Internet of Things (10 T) technology. The system achieves distributed collection and real-time transmission of environmental parameters (temperature and humidity) in the cargo area through multi-node LoRa wireless networking, employs Beidou/GPS dual-mode positioning and communication technology to establish a data interaction channel between the vehicle terminal and the cloud platform, and implements multi-modal control of refrigeration equipment based on a Programmable Logic Controller (PLC). Based on the thermodynamic equilibrium model of refrigerated cargo areas, and in conjunction with a collaborative control mechanism of dual actuators (evaporator fan and compressor), a multi-objective optimization model for Proportional-Integral-Derivative (PID) parameters centered on a genetic algorithm has been established. This model integrates the Integral of Time multiplied by Absolute Error (ITAE) index, energy consumption assessment, equipment wear, and constraint penalty functions, utilizing simulated binary crossover and polynomial mutation strategies to achieve global optimization of six-dimensional parameters. Experimental results indicate that the temperature and humidity measurement errors of the system comply with the technical specifications for temperature control facilities and equipment in cold chain logistics, the temperature control overshoot is significantly reduced, the adjustment time is notably shortened, and overall energy consumption is significantly decreased. The research findings enhance the intelligence level of environmental control in cold chain transportation and provide a reliable technical solution for reducing product loss."
+        },
+        {
+          "Title": "Mechatronics Application and Performance Analysis in Intelligent Transportation Systems",
+          "Year": 2025,
+          "Similarity_Percentage": 5.85,
+          "Authors": "Shuyue Huang",
+          "Venue": "Applied and Computational Engineering",
+          "Citation_Count": 0,
+          "URL": "https://doi.org/10.54254/2755-2721/2025.20055",
+          "Abstract": "This paper presents a comprehensive analysis of the integration of mechatronics in intelligent transportation systems (ITS), elucidating its functional capabilities and limitations. As urbanization accelerates and traffic demand rises, the ITS has emerged as vital solutions for addressing traffic congestion and safety issues. In this regard, mechatronics technology plays a key role by enhancing the intelligence of traffic management, thereby improving the overall efficiency and safety of transportation networks. Thus, the paper provides a detailed analysis of the mechatronics application in intelligent traffic signal control, road condition monitoring and management, and vehicle positioning and navigation. In the domain of intelligent traffic signal control, mechatronics technology facilitates adaptive signal adjustments through real-time data collection and analysis, effectively alleviating traffic congestion and enhancing road capacity. In the field of road condition monitoring and management, this technology combines advanced sensors and monitoring equipment to realize accurate identification and dynamic monitoring of vehicles, providing powerful support for traffic management and law enforcement. In addition, the use of mechatronics technology in critical areas such as vehicle positioning and navigation markedly enhances road utilization, effectively mitigates traffic congestion, as well as supports sustainable urban development initiatives. Meanwhile, the performance of mechatronics in ITS, including real-time, intelligence, safety and reliability, is analyzed, highlighting its remarkable effect in enhancing the overall performance of ITS."
+        },
+        {
+          "Title": "Monitoring Cold Chain Logistics by Means of RFID",
+          "Year": 2010,
+          "Similarity_Percentage": 5.55,
+          "Authors": "Luis Ruiz-Garc\u00eda, Loredana Lunadei",
+          "Venue": "InTech eBooks",
+          "Citation_Count": 62,
+          "URL": "https://doi.org/10.5772/8006",
+          "Abstract": "Every day, millions of tons of temperature sensitive goods are produced, transported, stored or distributed worldwide. For all these products the control of temperature is essential. The term \u201ccold chain\u201d describes the series of interdependent equipment and processes employed to ensure the temperature preservation of perishables and other temperaturecontrolled products from the production to the consumption end in a safe, wholesome, and good quality state (Zhang, 2007). In other words, it is a supply chain of temperature sensitive products. So temperature-control is the key point in cold chain operation and the most important factor when prolonging the practical shelf life of produce. Thus, the major challenge is to ensure a continuous \u2018cold chain\u2019 from producer to consumer in order to guaranty prime condition of goods (Ruiz-Garcia et al., 2007). These products can be perishable items like fruit, vegetables, flowers, fish, meat and dairy products or medical products like drugs, blood, vaccines, organs, plasma and tissues. All of them can have their properties affected by temperature changes. Also some chemicals and electronic components like microchips are temperature sensitive."
+        },
+        {
+          "Title": "Decision-making in cold chain logistics using data analytics: a literature review",
+          "Year": 2018,
+          "Similarity_Percentage": 5.51,
+          "Authors": "Atanu Chaudhuri, Iskra Dukovska\u2010Popovska, Nachiappan Subramanian, Hing Kai Chan, Ruibin Bai",
+          "Venue": "The International Journal of Logistics Management",
+          "Citation_Count": 222,
+          "URL": "https://doi.org/10.1108/ijlm-03-2017-0059",
+          "Abstract": "Purpose The purpose of the paper is to identify the multiple types of data that can be collected and analyzed by practitioners across the cold chain, the ICT infrastructure required to enable data capture and how to utilize the data for decision making in cold chain logistics. Design/methodology/approach Content analysis based literature review of 38 selected research articles, published between 2000 and 2016, was used to create an overview of data capture, technologies used for collection and sharing of data, and decision making that can be supported by the data, across the cold chain and for different types of perishable food products. Findings There is a need to understand how continuous monitoring of conditions such as temperature, humidity, and vibration can be translated to support real-time assessment of quality, determination of actual remaining shelf life of products and use of those for decision making in cold chains. Firms across the cold chain need to adopt appropriate technologies suited to the specific contexts to capture data across the cold chain. Analysis of such data over longer periods can also unearth patterns of product deterioration under different transportation conditions, which can lead to redesigning the transportation network to minimize quality loss or to take precautions to avoid the adverse transportation conditions. Research limitations/implications The findings need to be validated through further empirical research and modeling. There are opportunities to identify all relevant parameters to capture product condition as well as transaction data across the cold chain processes for fish, meat and dairy products. Such data can then be used for supply chain (SC) planning and pricing products in the retail stores based on product conditions and traceability information. Addressing some of the above research gaps will call for multi-disciplinary research involving food science and engineering, information technologies, computer science and logistics and SC management scholars. Practical implications The findings of this research can be beneficial for multiple players involved in the cold chain like food processing companies, logistics service providers, ports and wholesalers and retailers to understand how data can be effectively used for better decision making in cold chain and to invest in the specific technologies, which will suit the purpose. To ensure adoption of data analytics across the cold chain, it is also important to identify the player in the cold chain, which will drive and coordinate the effort. Originality/value This paper is one of the earliest to recognize the need for a comprehensive assessment for adoption and application of data analytics in cold chain management and provides directions for future research."
+        }
+      ],
+      "recommendations": [
+        "Substantial semantic overlap was detected. Investigate whether your proposed contribution differs meaningfully from existing work.",
+        "Clarify the unique problem statement and contribution in the abstract.",
+        "Read the top matching research papers and create a comparison table showing differences in objectives, methodology, datasets and results.",
+        "Conduct a separate patent and prior-art search before making any patentability claims."
+      ],
+      "limitations": [
+        "Published paper search results are not the entire published research corpus.",
+        "Comparison is against retrieved paper abstracts, not necessarily full-text papers.",
+        "Semantic similarity is not proof of plagiarism.",
+        "The novelty indicator is a heuristic, not a scientifically validated novelty or patentability score."
+      ]
+    },
+    "plagiarism": {
+      "filename": "MITS_03.01_02.pdf",
+      "similarity_model": "TF-IDF + LSA Semantic Projection",
+      "sources_used": [
+        "OpenAlex Literature"
+      ],
+      "total_passages": 67,
+      "passages_searched": 18,
+      "retrieved_snippets": 89,
+      "matched_passages": 18,
+      "flagged_passages": 0,
+      "high_risk_count": 0,
+      "medium_risk_count": 0,
+      "low_risk_count": 0,
+      "highest_similarity_indicator": 29.82,
+      "overall_originality_score": 88.76,
+      "results": [
+        {
+          "Location": "Page 3",
+          "Page Number": 3,
+          "Uploaded Passage": "The Food and Agriculture Organization (FAO) projects a 70% increase in food production and availability by 2050. This projection emphasizes the need for swift action to secure an ample food supply, given the expected global population of over 9 billion by 2050, which poses a considerable challenge. Thus, it is imperative to explore all possible avenues for progress, particularly in mitigating food losses attributed to the aforementioned challenges. The losses of temperature-sensitive food products are most pronounced in developing countries, where more than 80% of the world\u2019s population resides, resulting in the loss of approximately a quarter of the produced food due to the absence of a comprehensive cold chain. These substantial post-harvest losses have repercussions on the resilience of rural economies, significantly widening the disparity between consumer prices and the earnings received by farmers. Such losses not only limit consumer access to products but also diminish the income of farmers, discouraging them from continued production and market supply.",
+          "Matched Research Paper": "The methodology of the FAO study: Global Food Losses and Food Waste - extent, causes and prevention\u201d- FAO, 2011",
+          "Authors": "Josephine Gustafsson, Christel Cederberg, Ulf Sonesson, A. Emanuelsson",
+          "Source Section": "Abstract",
+          "Source Snippet": "Key wordsFood waste, food losses, low income countries, high income countries, food security",
+          "Semantic Similarity (%)": 58.23,
+          "Lexical Similarity (%)": 10.34,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 29.82,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://openalex.org/W2468533502",
+          "Corpus ID": "https://openalex.org/W2468533502"
+        },
+        {
+          "Location": "Page 11",
+          "Page Number": 11,
+          "Uploaded Passage": "Step 4: Selection of suitable equipment - when selecting equipment, it is essential to ensure that the chosen tools have minimal potential for data loss or errors. Additionally, the equipment should demonstrate high precision for each parameter, rapid response time, device sensitivity, and other pertinent criteria.",
+          "Matched Research Paper": "Material Handling Equipment Selection Using Weighted Utility Additive Theory",
+          "Authors": "Prasad Karande, Shankar Chakraborty",
+          "Source Section": "Abstract",
+          "Source Snippet": "Better utilization of manpower, providing product flexibility, increasing productivity, decreasing lead time, reduction in handling cost, increased efficiency of material flow, and enhancement of production process are some of the most important issues influencing material handling (MH) equipment selection decision. As a wide variety of MH equipment is available today, selection of the proper equipment for a designed manufacturing system is a complicated task. Selection of suitable MH equipment for a typical handling environment is found to be a multicriteria decision-making (MCDM) problem. As the selection process is found to be unstructured, characterized by domain dependent knowledge, there is a need to apply an efficient MCDM tool to select the most suitable MH equipment for the given application. This paper applies weighted utility additive (WUTA) method to solve an MH equipment selection problem. The ranking obtained using the WUTA method is compared with that derived by the past researchers which proves its potentiality, applicability, and accuracy to solve complex decision-making problems.",
+          "Semantic Similarity (%)": 43.95,
+          "Lexical Similarity (%)": 6.4,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 22.01,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.1155/2013/268708",
+          "Corpus ID": "https://openalex.org/W2058337722"
+        },
+        {
+          "Location": "Page 13",
+          "Page Number": 13,
+          "Uploaded Passage": "In addition to measuring temperature during transportation, monitoring temperature during storage is equally crucial, particularly for products that necessitate specific temperature conditions. The warehousing sector is experi- encing notable trends, including efforts to stabilize stock levels post-COVID pandemic, the integration and utilization of artificial intelligence (AI) in cold storage, the introduction of automation in warehousing, and the implementation of the IoT, among others [29, 30].",
+          "Matched Research Paper": "Economic Impact of Temperature Control during Food Transportation\u2014A COVID-19 Perspective",
+          "Authors": "Eulalia Skawi\u0144ska, Romuald I. Zalewski",
+          "Source Section": "Abstract",
+          "Source Snippet": "Temperature fluctuation and abuse in the food cold chain (FCC) is becoming an increasingly crucial factor in the process of food production and for the logistic business, especially in COVID-19 pandemic. The quality of perishable food products depends largely on accurate transport and maintenance temperature. The evidence for temperature-related food waste and loss is extensive. The research problem is thus: how to decrease and control food losses caused by temperature abuse in the FCC and restrictions due to the COVID-19 pandemic. The primary objective is to propose a framework for real-time temperature measurement protocols supported by passive RFID, IoT and Statistical Process Control (SPC) charts. This method allows not only the signaling of temperature abuse alerts but, in addition to hitherto methods, investigation and mitigation of the causes of process instability of individual FCC links in the future. The secondary objective is to delineate the necessary data sources and ways of their collection and utilization in order to decrease food losses and waste via process stabilization of temperature in transport and storage. As contribution to current literature and practice, we offer an in-depth analysis of threats in the FCC in food transport and storage infrastructure and a solution supplemented by SPC charts and tested in controlled experiments that is practicable from economic and technical standpoints.",
+          "Semantic Similarity (%)": 32.66,
+          "Lexical Similarity (%)": 4.8,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 16.38,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.3390/foods11030467",
+          "Corpus ID": "https://openalex.org/W4210748402"
+        },
+        {
+          "Location": "Page 10",
+          "Page Number": 10,
+          "Uploaded Passage": "When monitoring the temperature in a storage facility, the use of alarms is a viable option. The alarm must be triggered before the temperature falls below a specified level. What is crucial when using alarm systems, besides",
+          "Matched Research Paper": "F2F Storage Facility Monitoring System and Software Integration.",
+          "Authors": "Lada Osokina, Troy Ross, Igor Bondar, M. A. Osipov, Egor Terushev",
+          "Source Section": "Abstract",
+          "Source Snippet": "A storage facility with a total area of about 100 square meters was built with a purpose of testing both hardware and software components of the fissile material storage monitoring concept. This facility is divided into two rooms that simulate the actual vault and operator rooms. Both rooms house a number of equipment items intended for the storage facility monitoring application, including motion and break-beam sensors, radiation monitoring portal, radio frequency (RF) tags tracking container temperature and position, video cameras, and the first version of the Advanced Remote Monitoring System (ARMS). Data is collected and analyzed by unique software code. This paper presents the principles that served as a basis for implementing software developed for the Facility-to-Facility (F2F) monitoring system at the Fissile Material Storage Monitoring Facility located in Sarov, Russia. The software ties together a complete system of collecting and assessing sensor events as well as obtaining images from video cameras connected to the system. The system is built as a client/server-type system. Data received from various modules/system clients is stored at the server in the MS SQL Server database. Currently, the system modules have been implemented as follows: control of video cameras via the TCP/IP protocol, operations with RF-tags used in the F2F system, and transmission of data via the Echelon bus or ARMS.The modules are networked to the server via the TCP/IP protocol, and the server ensures that all of the modules written into its configuration file stay connected. In the process of the software design, special attention was given to the issue of reliable network communication between the modules and the server, and authenticity of data transmitted. The paper describes the data structure used for storing and displaying information on the F2F status, methods of improving reliability of the system functions, and a mechanism of getting images from video cameras without overworking the cameras or transmission channels, as well as a website structure that allows both assessment of the F2F status and system configuration.",
+          "Semantic Similarity (%)": 31.47,
+          "Lexical Similarity (%)": 4.11,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 15.6,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://openalex.org/W2426084646",
+          "Corpus ID": "https://openalex.org/W2426084646"
+        },
+        {
+          "Location": "Page 8",
+          "Page Number": 8,
+          "Uploaded Passage": "A temperature-time indicator is defined as a device used to display a measurable, time-temperature-dependent change, enabling the monitoring of the complete or partial temperature history of a product (typically food) to which it is attached. Temperature-time indicators designed for monitoring partial temperature history respond only when the temperature surpasses a permissible threshold that is sufficient to induce a change in the product\u2019s quality or compromise its safety. On the other hand, indicators allowing the monitoring of the complete temperature history respond throughout the entire transit of the product. The activation of temperature-time indicators should be straightforward and, based on the activation method, they are categorized into two groups. The first group consists of",
+          "Matched Research Paper": "Time\u2013Temperature Indicators (TTIs) for Monitoring Food Quality",
+          "Authors": "G. Kandeepan",
+          "Source Section": "Abstract",
+          "Source Snippet": "Temperature control in the food supply chain is a critical criterion for maintaining quality, safety, and shelf life. This can be achieved by an intelligent packaging (IP) device called time\u2013temperature indicators (TTIs). These integrators are instrumental in monitoring the storage time and temperature to which the food is exposed. The TTIs are classified as critical temperature indicators (CTIs), critical temperature-time indicators, and full history indicators. The chemical TTIs may be based on the concepts of polymerization, photochromic, redox, diffusion, or nanoparticle. The enzymatic TTIs are created by lipase, amylase, polyphenol oxidase, glucoamylase, laccase, urease, depolymerase, peroxidase, and esterase. The microbial TTIs are derived from lactic acid bacteria or Lactobacillus sakei . The other innovative TTIs include polymer/dye blends, photonic crystals, and electronic sensors. The TTIs have vast applications in the food matrix of fruits, vegetables, milk products, meat products, and mushrooms. The applicability of TTI is assessed through activation energy using the Arrhenius model. Several TTIs have been commercialized already, the prominent being MonitorMark, Timestrip, Fresh-Check, Checkpoint, Smartdots, SpotSee, etc. Most of the TTIs are chromogenic, and the color transition is easily appreciable to naked eye by the consumers, thus enabling decision-making in the purchase of stored foods. The affordability and smartphone software integration of TTI would take this usage a long way. Hence, TTIs are crucial in monitoring the shelf life and cutting down the wastage of foods.",
+          "Semantic Similarity (%)": 27.34,
+          "Lexical Similarity (%)": 7.86,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 15.05,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.1002/9781394189595.ch11",
+          "Corpus ID": "https://openalex.org/W4402910899"
+        },
+        {
+          "Location": "Page 1",
+          "Page Number": 1,
+          "Uploaded Passage": "1 University of Belgrade, Faculty of Transport and Traffic Engineering, 11000 Belgrade, Serbia 2 Department of Mechanical Engineering, MCKV Institute of Engineering, 711204 Howrah, India",
+          "Matched Research Paper": "Retrofitting of Communal Open Spaces Towards Climate Comfort: case study mega block in New Belgrade",
+          "Authors": "Aleksandra \u0110juki\u0107",
+          "Source Section": "Abstract",
+          "Source Snippet": "The focus of the research is mega-block in New Belgrade built in 1960`s, before and after transformation. The aim of research was to compare the parameters of bioclimatic urban design before and after the intervention. The results show decrease due to shading and evapotranspiration of 1\u00b0C to 2\u00b0C, in the central part of communal open space and increase of temperature along the edges of the blocks, where new buildings were built, as well as the incasement of vaporization. Analyze of two options of urban design (before and after intervention) done with ENVI-met virtual simulation shows that the outdoor comfort of transformed communal open space deteriorated.DOI: http://dx.doi.org/10.5755/j01.sace.10.1.8391",
+          "Semantic Similarity (%)": 24.35,
+          "Lexical Similarity (%)": 1.87,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 11.61,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.5755/j01.sace.10.1.8391",
+          "Corpus ID": "https://openalex.org/W2007396955"
+        },
+        {
+          "Location": "Page 6",
+          "Page Number": 6,
+          "Uploaded Passage": "The primary rationale for employing temperature and humidity monitoring devices lies in the imperative for constant and real-time surveillance of temperature or humidity. This is essential to ascertaining whether the quality of temperature-sensitive products is jeopardized due to exposure to adverse or undesirable conditions. The selection of the monitoring device, as well as the type of technology (active or passive system), should be guided by user requirements [12]. Depending on the purpose outlined by user requirements, the chosen device may serve as",
+          "Matched Research Paper": "Studies on the development and survival of Anopheles gambiae sensu stricto at various temperatures and relative humidities",
+          "Authors": "Mohamed Bayoh",
+          "Source Section": "Abstract",
+          "Source Snippet": "Anopheles gambiae sensu stricto is the most efficient malaria vector in Africa. Recent advances in mapping the distribution of this vector have exploited the relationship between climatic factors and vector parameters such as growth, survival and reproduction. This work was designed to investigate the effect of temperature and humidity on the development and survival of the vector and to test the use of recently developed tools in describing its distribution. The development rate and survival of the aquatic stages of the vector were investigated at 16 constant temperatures. Adults were produced between 16 -34\u00baC with a peak development rate at 28\u00baC and peak number of adults at 22 -26\u00baC. Larvae survived for less than 7 days at 10\u00ba, 12\u00ba, 38 \u00ba, and 40\u00baC but for more than 5 weeks, at 14-18\u00baC without any development of adults. Laboratory models accurately predicted development times at natural breeding sites in The Gambia suggesting the applicability of the models to field situations. The survival and mortality rates of adult An. gambiae s.s. were monitored at combinations of temperatures from 0-45\u00baC at 5 intervals and 40%, 60%, 80% and 100% relative humidity. Survival was highest at 15-25\u00baC and 60-100% relative humidity. The temperature - larva development relation was used to produce a distribution map across Africa while climatic data from sites at which chromosomal forms of the insect have been found were used to map the distribution of the forms across West Africa. Climate is an important determinant of insect distribution and the use of climate and vector parameters in describing or predicting vector and disease distribution will provide a cheaper and less labour intensive tool than traditional methods.",
+          "Semantic Similarity (%)": 21.7,
+          "Lexical Similarity (%)": 2.63,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 10.69,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://openalex.org/W791838053",
+          "Corpus ID": "https://openalex.org/W791838053"
+        },
+        {
+          "Location": "Page 3",
+          "Page Number": 3,
+          "Uploaded Passage": "(3) Real-time inspection of procedures - Due to the heightened sensitivity of cold chain products to weather factors compared to other goods, they undergo thorough inspection, particularly during procedures tailored for the cold chain. Monitoring during transportation assumes a pivotal role in ensuring the integrity of the cold chain in this context.",
+          "Matched Research Paper": "Design and real-time sensitivity evaluation of directional eddy current probes on extracted rails",
+          "Authors": "Meirbek Mussatayev, Ruby Kempka, Kate Tomlinson, Roger Lewis, Damira Smagulova",
+          "Source Section": "Abstract",
+          "Source Snippet": "The occurrence of surface and sub-surface local damage, such as squats and studs, primarily attributed to rail-wheel contact within rail tracks, underscores the necessity for developing non-destructive testing methods. Such methods should ideally be high-speed, non-contact, and readily adaptable. Initial studies were undertaken to ascertain the optimal configurations of directional transmit and differential receiver eddy-current testing (ECT) sensors for detecting artificially induced rail defects. Discrepancies were observed in the response of the developed ECT sensors when compared to real rail damage. Consequently, this research evaluates the real-time efficacy of the original figure-8 transmit configuration with non-unity aspect ratio differential receivers against a novel dual figure-8 transmit design paired with unity aspect ratio receivers. The comparison focuses on their respective capabilities in detecting actual defects induced within rail steel samples, aiming to provide crucial insights for future in-line measurements using a trolley on a live rail network. ECT achieved a signal-to-noise ratio (SNR) exceeding 47 for rail studs, while \u03bc -CT scans validated these results by confirming an approximate defect depth of 7.9 mm and width of 36 mm. Quantitative characterization was achieved through an evaluation of the SNR, indicating the desirability of lower frequencies for facilitating electronic data acquisition and processing. Additionally, lift-off sensitivity analysis demonstrated that the optimized probe design, operating at the optimum frequency, could detect targeted defects with up to a 10 mm lift-off distance, achieving an SNR of 5.",
+          "Semantic Similarity (%)": 21.89,
+          "Lexical Similarity (%)": 1.64,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 10.42,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.1016/j.measurement.2025.119611",
+          "Corpus ID": "https://openalex.org/W4415985936"
+        },
+        {
+          "Location": "Page 12",
+          "Page Number": 12,
+          "Uploaded Passage": "The paramount innovations in the cold chain are specifically associated with the monitoring and surveillance of vehicle temperature conditions, employing remote sensors to mitigate the wastage of products falling below acceptable quality standards. Sensors, as devices facilitating the observation of temperature ranges, are adaptable to the specific requirements of the transported goods. Although the majority of innovations are directed towards the air transport sector, there is a discernible increase in innovative solutions within ocean transport as well [10].",
+          "Matched Research Paper": "Development of Reference Process Model and Reference Architecture for Pharmaceutical Cold Chain",
+          "Authors": "Divya Sasi Latha, Taweesak Samanchuen",
+          "Source Section": "Abstract",
+          "Source Snippet": "Although the competence level in pharmaceutical cold chain logistics is adequate in the current healthcare sector, the future will be more unpredictable, disruptive, and chaotic than the world of today because of rapid technological changes, as well as social disruption. This work introduces and evaluates a new cold chain structure based on the enhanced reference process model (RPM) and reference architecture (RA) for the pharmaceutical cold chain competence design. The modified Delphi technique is used to design a systematic decision context to evaluate the improved RPM and RA and produce a competence design by obtaining agreement from a panel of experts. Ten experts in cold chain logistics took part in the modified Delphi assessment process to describe the model and architecture for an evaluation lead. They defined it as the assessment associated with the professional related to cold chain accreditation. Ten participants from six countries were asked questions regarding their expertise, abilities, and opinions in the first round, and their comments were collected. In the second and third rounds, comments and consensus were collected, which were set at 80% for RPM and RA. This work proposes an innovative scheme for developing occupational standards based on the RPM and RA, as opposed to the traditional method of employing functional analysis to establish occupational standards. This work can be further expanded to develop professional competencies in the pharmaceutical cold chain.",
+          "Semantic Similarity (%)": 20.37,
+          "Lexical Similarity (%)": 3.57,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 10.42,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.3390/su15053935",
+          "Corpus ID": "https://openalex.org/W4321499811"
+        },
+        {
+          "Location": "Page 2",
+          "Page Number": 2,
+          "Uploaded Passage": "For numerous product categories, transporting them under temperature-controlled conditions is not a choice but an absolute imperative. The pharmaceutical industry forecasts that by 2021, the value of pharmaceutical cold chain logistics will reach $16.6 billion [2]. Exposure of cargo to temperature factors exceeding prescribed limits can lead to damage. While this damage is apparent in some cases, such as with bananas, in other scenarios, like transporting",
+          "Matched Research Paper": "Biostimulants Application in Horticultural Crops under Abiotic Stress Conditions",
+          "Authors": "Roberta Bulgari, Giulia Franzoni, Antonio Ferrante",
+          "Source Section": "Abstract",
+          "Source Snippet": "Abiotic stresses strongly affect plant growth, development, and quality of production; final crop yield can be really compromised if stress occurs in plants\u2019 most sensitive phenological phases. Additionally, the increase of crop stress tolerance through genetic improvements requires long breeding programmes and different cultivation environments for crop performance validation. Biostimulants have been proposed as agronomic tools to counteract abiotic stress. Indeed, these products containing bioactive molecules have a beneficial effect on plants and improve their capability to face adverse environmental conditions, acting on primary or secondary metabolism. Many companies are investing in new biostimulant products development and in the identification of the most effective bioactive molecules contained in different kinds of extracts, able to elicit specific plant responses against abiotic stresses. Most of these compounds are unknown and their characterization in term of composition is almost impossible; therefore, they could be classified on the basis of their role in plants. Biostimulants have been generally applied to high-value crops like fruits and vegetables; thus, in this review, we examine and summarise literature on their use on vegetable crops, focusing on their application to counteract the most common environmental stresses.",
+          "Semantic Similarity (%)": 18.49,
+          "Lexical Similarity (%)": 0.97,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 8.66,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.3390/agronomy9060306",
+          "Corpus ID": "https://openalex.org/W2951834478"
+        },
+        {
+          "Location": "Page 6",
+          "Page Number": 6,
+          "Uploaded Passage": "road transportation within Europe, accommodating temperatures ranging from +2\u2103to +8\u2103and from +15\u2103to +25\u2103[13]. Bi-temp trailers enable the partitioning of cargo space into two temperature zones, facilitated by the evaporator controlling the temperature in the rear section of the trailer [13]. Figure 2 depicts both types, with arrows indicating the directions of airflow within the trailers.",
+          "Matched Research Paper": "Moving towards Greener Road Transportation: A Review",
+          "Authors": "Nick Rigogiannis, Ioannis Bogatsis, Christos Pechlivanis, Anastasios Ch. Kyritsis, Nick Peter Papanikolaou",
+          "Source Section": "Abstract",
+          "Source Snippet": "Road transportation accounts for about 20% of the total GHG emissions in the EU. Nowadays, the substitution of conventional fossil fuel-based ICEs with electric engines, or their hybridization, operating along with Energy Storage Systems, seems to be the most appropriate measure to achieve reductions in both fuel consumption and GHGs. However, EVs encounter crucial challenges, such as long charging time and limited driving range. Hence, the transition to the mass adoption of EVs requires considerable effort and time. However, significant steps have been taken in the hybridization of road vehicles, with the aid of renewables and energy recovery/saving systems. In this context, this paper presents a comprehensive literature review of modern green technologies for GHG reduction that are applicable to road transportation, such as on-vehicle energy harvesting and recovery (e.g., thermal, kinetic, etc.) systems and the incorporation of RES into EV charging stations. The impact of road vehicles on the environment is discussed in detail, along with the EU roadmap towards the decarbonization of transportation. Next, methods and techniques for fuel consumption and GHG reduction are systematically presented and categorized into on-vehicle and off-vehicle ones. Finally, a future outlook on more environmentally friendly road transportation is presented.",
+          "Semantic Similarity (%)": 15.58,
+          "Lexical Similarity (%)": 3.54,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 8.25,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.3390/cleantechnol5020038",
+          "Corpus ID": "https://openalex.org/W4380049851"
+        },
+        {
+          "Location": "Page 7",
+          "Page Number": 7,
+          "Uploaded Passage": "Some advanced electronic devices also enable the collection of humidity data. However, it is generally considered that exposing products to humidity has a minimal negative impact on pharmaceuticals when they are sealed within primary packaging in a closed active or passive system. The accuracy and performance level of these devices vary depending on the manufacturer, so careful consideration is necessary in their selection to meet specific user requirements. Different devices generate diverse types and volumes of information. Devices like electronic data logging monitors can retrieve time and temperature records for the purpose of generating information in compliance with relevant regulatory requirements for documented data storage. In most cases, downloaded time and temperature data should be stored for a minimum of three years in an unchanged format that facilitates data retrieval. Suitable formats include printed hard copies or unaltered and renewable electronic media, such as computer hard drives, tape drives, flash drives, or DVDs. Storage in the form of secure web data may also be an acceptable solution [12].",
+          "Matched Research Paper": "Advanced Implantable Biomedical Devices Enabled by Triboelectric Nanogenerators",
+          "Authors": "Chan Wang, Qiongfeng Shi, Chengkuo Lee",
+          "Source Section": "Abstract",
+          "Source Snippet": "Implantable biomedical devices (IMDs) play essential roles in healthcare. Subject to the limited battery life, IMDs cannot achieve long-term in situ monitoring, diagnosis, and treatment. The proposal and rapid development of triboelectric nanogenerators free IMDs from the shackles of batteries and spawn a self-powered healthcare system. This review aims to overview the development of IMDs based on triboelectric nanogenerators, divided into self-powered biosensors, in vivo energy harvesting devices, and direct electrical stimulation therapy devices. Meanwhile, future challenges and opportunities are discussed according to the development requirements of current-level self-powered IMDs to enhance output performance, develop advanced triboelectric nanogenerators with multifunctional materials, and self-driven close-looped diagnosis and treatment systems.",
+          "Semantic Similarity (%)": 15.94,
+          "Lexical Similarity (%)": 1.72,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 7.78,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.3390/nano12081366",
+          "Corpus ID": "https://openalex.org/W4224243789"
+        },
+        {
+          "Location": "Page 2",
+          "Page Number": 2,
+          "Uploaded Passage": "The continuous monitoring of transport vehicles, ensuring the tracking of crucial parameters, plays a pivotal role in facilitating proper transportation to preserve the integrity and quality of products. This aspect constitutes an additional critical factor that should be prioritized in the pursuit of successful deliveries. Despite companies often placing reliance on packaging for shipments, they frequently overlook the significance of monitoring. Packaging, while crucial, represents just one facet of a securely transported, temperature-controlled shipment. Even after selecting the most suitable packaging solution, numerous potential variables and uncertainties during transport can lead to exceeding the temperature range the packaging is designed for, resulting in product spoilage. Hence, it is imperative to engage in continuous temperature monitoring, providing insights and enabling prompt corrective measures in the event of temperature range exceedance. In addition to monitoring temperature throughout the transportation process, tracking during storage is equally vital, as temperature-sensitive products can be susceptible to spoilage during reception or storage. Hence, it is imperative to establish optimal conditions for the storage of such goods. Achieving suitable storage conditions necessitates the utilization of proper temperature measuring and monitoring devices. Having all that was previously said in mind, this paper aims to propose a framework for monitoring temperature in cold chains, with special emphasis on transportation and warehousing processes.",
+          "Matched Research Paper": "IOT Based GPS Vehicle Tracking and Monitoring System",
+          "Authors": "Para Keerti, Kandela Ruchitha, R Venkata Krishna, Nazreen Tabassum, Abdul Faraz",
+          "Source Section": "Abstract",
+          "Source Snippet": "In the current era of rapid technological advancement, the need for intelligent transportation solutions has become more crucial than ever, especially in urban environments where vehicular density, security concerns, and traffic management present growing challenges. This project presents the design and development of an IoT-based GPS vehicle tracking and monitoring system leveraging the capabilities of the ESP32 microcontroller, which is known for its robust processing power and built-in Wi-Fi and Bluetooth connectivity. The proposed system is a comprehensive, real-time vehicle tracking solution that enables accurate location monitoring, status updates, and vehicle movement analysis. By integrating GPS modules for precise location data and utilizing cloud-based IoT platforms for data transmission and visualization, this system provides a reliable method for fleet management, theft prevention, and logistical efficiency.",
+          "Semantic Similarity (%)": 15.2,
+          "Lexical Similarity (%)": 1.94,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 7.52,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.47392/irjaem.2025.0342",
+          "Corpus ID": "https://openalex.org/W4410965193"
+        },
+        {
+          "Location": "Page 4",
+          "Page Number": 4,
+          "Uploaded Passage": "Vehicles under temperature control refer to those equipped with an isolated, thermostat-controlled cargo space designed to maintain a controlled temperature environment, preventing products from being exposed to excessively",
+          "Matched Research Paper": "Recent active thermal management technologies for the development of energy-optimized aerospace vehicles in China",
+          "Authors": "Ji\u2010Xiang Wang, Yunze Li, Xiangdong Liu, Chaoqun Shen, Hongsheng Zhang",
+          "Source Section": "Abstract",
+          "Source Snippet": "Recently, the development of modern vehicles has brought about aggressive integration and miniaturization of on-board electrical and electronic devices. It will lead to exponential growth in both the overall waste heat and heat flux to be dissipated to maintain the devices within a safe temperature range. However, both the total heat sinks aboard and the cooling capacity of currently utilized thermal control strategy are severely limited, which threatens the lifetime of the on-board equipment and even the entire flight system and shrink the vehicle\u2019s flight time and range. Facing these thermal challenges, the USA proposed the program of \u201cINVENT\u201d to maximize utilities of the available heat sinks and enhance the cooling ability of thermal control strategies. Following the efforts done by the USA researchers, scientists in China fought their ways to develop thermal management technologies for Chinese advanced energy-optimized airplanes and spacecraft. This paper elaborates the available on-board heat sinks and aerospace thermal management systems using both active and passive technologies not confined to the technology in China. Subsequently, active thermal management technologies in China including fuel thermal management system, environment control system, non-fuel liquid cooling strategy are reviewed. At last, space thermal control technologies used in Chinese Space Station and Chang\u2019e-3 and to be used in Chang\u2019e-5 are introduced. Key issues to be solved are also identified, which could facilitate the development of aerospace thermal control techniques across the world.",
+          "Semantic Similarity (%)": 12.3,
+          "Lexical Similarity (%)": 3.26,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 6.68,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.1016/j.cja.2020.06.021",
+          "Corpus ID": "https://openalex.org/W3043458408"
+        },
+        {
+          "Location": "Page 14",
+          "Page Number": 14,
+          "Uploaded Passage": "The sole limitation of this study lies in the isolated examination of the transportation process, excluding the consideration of other activities such as reception, dispatch, etc. This study opens up numerous directions for future research. Subsequent papers should address decisions regarding the selection of suitable solutions and devices, with a substantial portion of the criteria and alternatives outlined in this study. Furthermore, it is crucial to evaluate the risks that emerge within the cold chain. Attention should also be directed towards other facets of the cold chain, including handling, storage, etc. A comprehensive understanding and the ability to make appropriate decisions in the cold chain can only be attained by considering all its activities.",
+          "Matched Research Paper": "Research Studies and Reports on Examinations",
+          "Authors": "",
+          "Source Section": "Abstract",
+          "Source Snippet": "Informal Tests for Classroom Use, emphasizes the need for the school teacher to make his classroom tests as reliable and valid as possible. To do so he must state the purpose of his test, state the objectives of his lessons and his examination and then construct questions tailored to measure these objectives.A variety of question types are listed and some hints are given for constructing improved examinations. Post-examination item analysis is recommended in the pursuit of better assessments.L \u2022 S. Skurnik: Item Banking is put forward as a flexible, economic procedure for assessing the achievement of students in specified subject a r e a s .An item bank is a library of examination questions or items which are found through both expert judgement and experimental evidence to be effective for measuring proficiency on a common scale of achievement although different curriculum objectives have been pursued toward that end. An item bank, it is argued, holds promise as a useful means for expediting curriculum reform, can contribute to better teaching, better examining and, by extension, better services to the community for whom the benefits of education are ultimately intended.P.J. Hitchman; Examining Spoken English, reviews the problems associated with examining spoken language and describes how better standardization can be obtained among examiners and a more suitable form of examination developed. The central target is to assess what people actually do in the use of language and the newer tests of language include the assessment of reading, conversation, group discussion skills and public speaking abilities. Problems of reliability and validity are in need of research to ensure both accuracy and truthfulness of the examination results.R.H. Dave and Y .B .Patwardhan; Improving Practical Examinations in Science Subjects, considers many of the shortcomings of practical examinations arising from a poor sampling of prectical work skills, the absence of reliable criteria of assessment and a lack of comparability between exercises as well as examiners. An improved procedure is recommended whereby practical skill is specified in terms of both the process and product of performance. Detailed behaviours are listed and it is suggested that both reliability and validity will be improved by: increasing the number of exercises used, making them more objective, improving the sampling of both abilities and content, and improving both the scoring procedures and the reporting procedures. The encouraging results of a pilot project are described and a number of recommendations are made to improve the effects of science education. An example of a fictitious test blueprint is set out below. Sample Blueprint for a Mathematics ExaminationObjectives Knowledge of t e r m s , facts Understanding of concepts Routine calculations . .Application to new problems Total emphasis Nos.& Numerals 10 10 5 15 40 Measurement F 5 5 5 5 20 ractions 5 5 5 5 20 Geometry 5 10 0 5 20 Total 25 30 15 30 100(iii) The third stage in developing the test r e q u i r e s a decision on the form of the questions to be asked. There is no question type ideally suited for all p u r p o s e s .F o r i n s t a n c e , s h o r t -a n s w e r questions which r e q u i r e pupils to fill in the blank or complete a sentence a r e useful for covering a wide range of facts in a short time. Outside of mathematical subjects they a r e l e s s useful for estimating depth of understanding without introducing some ambiguity in the question or subjectivity in the marking. Multiple -choice questions a r e widely used in standardized t e s t s and externaT\"examinations because they can sample the whole course widely and efficiently, and test higher objectives, but such questions a r e not easy for classroom t e a c h e r s to p r e p a r e and they do not examine the ability of the pupil to generate and organize his own i d e a s .Matching questions a r e best suited to measuring knowledge of homogeneous sets of facts o r conventions. Pupils may be asked to match books with their a u t h o r s , chemical compounds with formulae, countries with e x p o r t s , e t c .They should not be used however, unless the contents of each list form a homogeneous group, so that each item on one list is a plausible match for each item in the other l i s t .T r u e -f a l s e questions may have some value in classroom t e s t s since they enable the t e a c h e r to sample widely in a short time, but they a r e frequently superficial, they a r e unsuitable if the truth of each statement i s not absolute, and they a r e prone to be unreliable due to guessing on the part of the pupils. They can be modified of c o u r s e , by requiring pupils to c o r r e c t false statements, o r to classify a statement as \"sometimes t r u e \" , depending on other f a c t o r s .P e r h a p s t h e i r g r e a t e s t value is as a starting point for classroom d i s c u s s i o n .E s s a y questions compensate for some of the deficiencies of other question types in that they do r e q u i r e the pupil to e x p r e s s his own i d e a s , and to demonstrate fluency and organization. However, they cannot measure as many aspects of a course as do s h o r t -a n s w e r questions, and they a r e difficult to mark r e l i a b l y .* p< .05.",
+          "Semantic Similarity (%)": 12.49,
+          "Lexical Similarity (%)": 1.84,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 6.27,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.14217/9781848592100-10-en",
+          "Corpus ID": "https://openalex.org/W4250073468"
+        },
+        {
+          "Location": "Page 4",
+          "Page Number": 4,
+          "Uploaded Passage": "The benefits of innovations in the cold chain extend beyond profitability. Numerous significant advantages are associated with temperature control. Monitoring allows timely intervention, whether in the delivery through cold chains or in inspecting and repackaging damaged goods. In a broader sense, users gain crucial insights for making informed business decisions, resulting in a better user experience and often increased profitability. New technologies not only enhance the user experience but also contribute to the reduction of food and medical waste through proper monitoring and swift interventions. This, in turn, safeguards the integrity of transporting and distributing perishable products, particularly in regions where this is pivotal [10]. Transport monitoring provides, alongside enhanced profitability, a decreased burden on the service provider regarding temperature regimes, strengthened trust between contractual parties, reduced fuel consumption, lower operational costs for the fleet (when logistic provider services are utilized), and diminished redelivery expenses. A crucial advantage of monitoring temperature conditions during transport is compliance with regulatory standards, whether they are national or international, such as the U.S. Food Safety Modernization Act (FSMA) and Good Distribution Practice for Pharmaceutical Products (European Directive 92/25/EEC) [11].",
+          "Matched Research Paper": "Enhancing Agricultural Innovation: How to Go Beyond the Strengthening of Research Systems",
+          "Authors": "World Bank",
+          "Source Section": "Abstract",
+          "Source Snippet": "Knowledge intensiveness has featured prominently in most strategies to promote agricultural development. In the past strengthened research systems may have increased the supply of new knowledge and technologies, but that has not necessarily translated into enhanced agricultural growth. Knowledge converts into products and services through an innovation system -- a network of organizations, enterprises and individuals focusing on bringing new knowledge into economic use, together with the institutions and policies that enable a well-functioning network. This book assesses the usefulness of the innovation systems concept in guiding investments to support knowledge intensive, sustainable agricultural development for developing countries and its collaborators.",
+          "Semantic Similarity (%)": 11.9,
+          "Lexical Similarity (%)": 2.34,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 6.17,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.1596/24105",
+          "Corpus ID": "https://openalex.org/W4210973395"
+        },
+        {
+          "Location": "Page 9",
+          "Page Number": 9,
+          "Uploaded Passage": "The EDI is a hybrid electronic instrument programmed as an ETI with the capability for reporting and data generation, along with increased flexibility in data management. It utilizes a pre-programmed temperature threshold for post-analysis, usually carried out by trained personnel [6] (Figure 9).",
+          "Matched Research Paper": "Exploring an effective energy transition management framework for the South African energy sector",
+          "Authors": "Vuyisile Patrick Lloyd",
+          "Source Section": "Abstract",
+          "Source Snippet": "Purpose \u2013 The global energy transition slowed in 2019 according to the Energy Transition Index report from World Economic Forum, and South Africa (SA) was ranked one hundred and fourteenth out of the one hundred and fifteen countries assessed South Africa thus demonstrated low results in both the energy system performance index and the readiness for energy transition. A range of countries are also facing challenges that are central to the transformation of the energy sector, including protecting the environment, energy security and climate change. These persistent global crises and problems experienced by the energy sector in relation also to scarcity of natural resources, widening social inequalities and environmental degradation, have necessitated reforms and transitions in the energy sector. Design/Methodology/Approach \u2013 This study follows an interpretivism research philosophy because it is more suitable for a qualitative research methodology. The strategy of case study research is related to the paradigm of interpretivism approach and thus to the methodology of qualitative research. Various research strategies are used to gain in-depth knowledge, including the use of a case study research methodology to investigate a particular natural setting phenomenon. The research methodology with the embedded sub-units of analysis uses a single case study instrument. The primary unit of analysis considered for this study is the energy sector in South Africa in its current state. For this study, semi-structured interviews are utilised as the research instrument forming the primary data. Practical implications \u2013 Transition management and research propositions as conceptualised in this case study are theoretical concepts that management could use to positively influence the South African energy transition. Study limitations \u2013 SA is seriously impacted by the spread of the COVID-19 pandemic since the beginning of 2020. The online research approach used resulted in some limitations during data collection, not being able to conduct interviews face-to-face and inability to observe participants during data collection. The researcher also found limitations on accessing data from some of the energy experts recruited to participate in the research. Some reported being busy and not having time to fill out the questionnaires. The researcher carried out follow-ups and recruited new participants. iii Primary data was ultimately collected from a total of five energy experts who participated in the study against the initial plan for eight participants. Originality/Value \u2013 Most energy transition studies have focused almost entirely on energy technologies choices. The research intends to contribute to the body of knowledge and provides solutions for management, government and energy sector stakeholders to build strategies to resolve the complex and persistent challenges that slow down the energy transition in South Africa. Research Type \u2013 Case study research.",
+          "Semantic Similarity (%)": 10.36,
+          "Lexical Similarity (%)": 2.58,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 5.56,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://openalex.org/W7220757936",
+          "Corpus ID": "https://openalex.org/W7220757936"
+        },
+        {
+          "Location": "Page 1",
+          "Page Number": 1,
+          "Uploaded Passage": "Abstract: In the face of the increasingly demanding of goods transportation and storage, the orchestration of cold chain logistics emerges as a critical and multifaceted endeavor. This study, addressing a notable gap in literature, establishes a comprehensive framework for temperature monitoring within cold chain logistics, focusing particularly on transportation and warehousing aspects. The complexity of managing temperature-sensitive goods is amplified by the burgeoning number of entities involved in this sector, underscoring the need for a robust monitoring approach. Recent global challenges have precipitated a series of disruptive events, further complicating the reliable transport of temperature-sensitive commodities. In light of these challenges, the necessity for meticulous temperature control during both transportation and warehousing phases is paramount; lapses in this regard could lead to grave consequences. A thorough analysis of existing cold chain delivery systems was conducted, alongside an examination of various temperature monitoring devices utilized in vehicle cargo compartments and storage facilities. The study not only scrutinizes current trends but also introduces novel solutions for effective monitoring. By exploring and evaluating these elements, the research contributes significantly to both theoretical and practical spheres, offering a solid foundation for future investigations and guidance for practitioners and decision-makers in the field. This exploration revealed the imperative for advanced sensor technologies and integrated data management systems, capable of providing real-time, accurate temperature readings throughout the entire cold chain process. The integration of smart transportation solutions, leveraging Internet of Things (IoT) technology, emerges as a pivotal factor in enhancing the reliability and efficiency of temperature monitoring. Additionally, the study underscores the importance of standardized protocols and practices across the industry to ensure consistency and reliability in temperature management. In conclusion, the framework proposed in this study not only addresses existing challenges in cold chain logistics but also paves the way for innovative approaches in temperature monitoring, fostering enhanced quality control and safety in the transportation and storage of temperature-sensitive goods.",
+          "Matched Research Paper": "Urban Transportation Networks Resilience: Indicators, Disturbances, and Assessment Methods",
+          "Authors": "Mohammad Zaher Serdar, Muammer Ko\u00e7\u202c, Sami G. Al\u2010Ghamdi",
+          "Source Section": "Abstract",
+          "Source Snippet": "Due to a surge in the frequency and intensity of disruptive events, such as natural disasters, the Covid-19 pandemic, and intentional attacks, the concept of resilience has attracted increased attention in recent years. Many scholars have focused on transportation network resilience because of its importance in society's well-being and recovery efforts after disturbances. Existing studies have suggested various definitions, indicators, and methods for assessing the resilience of transportation networks. This variation is due to differences in the nature, scale, and impact of disturbances. This systematic literature review presents resilience assessment methods for transportation networks, indicators, and disturbance categories. A new representation is suggested for the relationships between performance, time, and resilience, emphasizing other network characteristics and their association with resilience. Resilience indicators are categorized, and disturbance categories are analyzed. Approaches are grouped based on their methodologies and presenting their strengths and limitations. This paper directs future studies toward investigating emerging threats, including climate change, pandemics, cybersecurity, failure propagation, and the impacts of new technologies and paradigms on urban transportation resilience. Additionally, it highlights the benefits of identifying a reference metric. Finally, this paper promotes resilience-based thinking to address challenges facing cities worldwide as a cornerstone for creating lasting sustainable development.",
+          "Semantic Similarity (%)": 5.19,
+          "Lexical Similarity (%)": 3.19,
+          "Exact Phrase Overlap (%)": 0.0,
+          "Combined Similarity Indicator (%)": 3.45,
+          "Risk Level": "LOW",
+          "Flagged for Review": false,
+          "Source URL": "https://doi.org/10.1016/j.scs.2021.103452",
+          "Corpus ID": "https://openalex.org/W3206186094"
+        }
+      ],
+      "annotated_artifact": "annotated_plagiarism_report.pdf",
+      "limitations": [
+        "Only retrieved Semantic Scholar / OpenAlex snippets are compared.",
+        "Not every published research paper is indexed or searchable.",
+        "Similarity does not establish plagiarism.",
+        "Properly cited quotations and common technical phrases may also produce similarity matches."
+      ]
+    },
+    "technical_review": {
+      "filename": "MITS_03.01_02.pdf",
+      "overall_score": 66.0,
+      "overall_status": "SATISFACTORY",
+      "sections_detected": 5,
+      "total_words": 8991,
+      "summary_rows": [
+        {
+          "Section": "Abstract",
+          "Weight": "20%",
+          "Word Count": 331,
+          "Quality Score (%)": 66.67,
+          "Status": "SATISFACTORY",
+          "Passed Checks": 4,
+          "Total Checks": 6
+        },
+        {
+          "Section": "Introduction",
+          "Weight": "20%",
+          "Word Count": 7056,
+          "Quality Score (%)": 100.0,
+          "Status": "GOOD",
+          "Passed Checks": 6,
+          "Total Checks": 6
+        },
+        {
+          "Section": "Methodology",
+          "Weight": "25%",
+          "Word Count": 872,
+          "Quality Score (%)": 66.67,
+          "Status": "SATISFACTORY",
+          "Passed Checks": 4,
+          "Total Checks": 6
+        },
+        {
+          "Section": "Results",
+          "Weight": "20%",
+          "Word Count": 147,
+          "Quality Score (%)": 50.0,
+          "Status": "NEEDS IMPROVEMENT",
+          "Passed Checks": 3,
+          "Total Checks": 6
+        },
+        {
+          "Section": "Conclusion",
+          "Weight": "15%",
+          "Word Count": 1432,
+          "Quality Score (%)": 40.0,
+          "Status": "NEEDS IMPROVEMENT",
+          "Passed Checks": 2,
+          "Total Checks": 5
+        }
+      ],
+      "sections": {
+        "Abstract": {
+          "section": "Abstract",
+          "words": 331,
+          "score": 66.67,
+          "status": "SATISFACTORY",
+          "checks": [
+            {
+              "check": "Suitable abstract length (100-350 words)",
+              "status": "PASS",
+              "feedback": "Keep the abstract concise and include the key research elements.",
+              "score": 1
+            },
+            {
+              "check": "Research objective identified",
+              "status": "PASS",
+              "feedback": "Clearly state the purpose or objective of the research.",
+              "score": 1
+            },
+            {
+              "check": "Method or approach mentioned",
+              "status": "PASS",
+              "feedback": "Briefly explain the method or approach used.",
+              "score": 1
+            },
+            {
+              "check": "Results or findings mentioned",
+              "status": "NEEDS IMPROVEMENT",
+              "feedback": "Mention the main results or findings.",
+              "score": 0
+            },
+            {
+              "check": "Conclusion or contribution mentioned",
+              "status": "NEEDS IMPROVEMENT",
+              "feedback": "Explain the main outcome or contribution.",
+              "score": 0
+            },
+            {
+              "check": "Quantitative evidence included",
+              "status": "PASS",
+              "feedback": "Include an important numerical result when appropriate.",
+              "score": 1
+            }
+          ],
+          "suggestions": [
+            "Mention the main results or findings.",
+            "Explain the main outcome or contribution."
+          ]
+        },
+        "Introduction": {
+          "section": "Introduction",
+          "words": 7056,
+          "score": 100.0,
+          "status": "GOOD",
+          "checks": [
+            {
+              "check": "Adequate introduction length (150+ words)",
+              "status": "PASS",
+              "feedback": "Expand the background and context if necessary.",
+              "score": 1
+            },
+            {
+              "check": "Research background present",
+              "status": "PASS",
+              "feedback": "Explain the background of the research topic.",
+              "score": 1
+            },
+            {
+              "check": "Problem statement present",
+              "status": "PASS",
+              "feedback": "Clearly identify the problem being addressed.",
+              "score": 1
+            },
+            {
+              "check": "Research gap identified",
+              "status": "PASS",
+              "feedback": "Explain what existing research has not addressed.",
+              "score": 1
+            },
+            {
+              "check": "Research objective present",
+              "status": "PASS",
+              "feedback": "State the objective of the research.",
+              "score": 1
+            },
+            {
+              "check": "References or citations present",
+              "status": "PASS",
+              "feedback": "Support background statements with relevant citations.",
+              "score": 1
+            }
+          ],
+          "suggestions": []
+        },
+        "Methodology": {
+          "section": "Methodology",
+          "words": 872,
+          "score": 66.67,
+          "status": "SATISFACTORY",
+          "checks": [
+            {
+              "check": "Adequate methodology length (150+ words)",
+              "status": "PASS",
+              "feedback": "Provide sufficient detail about the research procedure.",
+              "score": 1
+            },
+            {
+              "check": "Data or sample described",
+              "status": "PASS",
+              "feedback": "Describe the dataset, sample or research material.",
+              "score": 1
+            },
+            {
+              "check": "Procedure or research approach explained",
+              "status": "NEEDS IMPROVEMENT",
+              "feedback": "Explain the research process step by step.",
+              "score": 0
+            },
+            {
+              "check": "Tools, techniques or models identified",
+              "status": "PASS",
+              "feedback": "Identify the tools, models or techniques used.",
+              "score": 1
+            },
+            {
+              "check": "Evaluation method identified",
+              "status": "PASS",
+              "feedback": "Explain how the proposed method is evaluated.",
+              "score": 1
+            },
+            {
+              "check": "Implementation or reproducibility details",
+              "status": "NEEDS IMPROVEMENT",
+              "feedback": "Add details that would help another researcher reproduce the work.",
+              "score": 0
+            }
+          ],
+          "suggestions": [
+            "Explain the research process step by step.",
+            "Add details that would help another researcher reproduce the work."
+          ]
+        },
+        "Results": {
+          "section": "Results",
+          "words": 147,
+          "score": 50.0,
+          "status": "NEEDS IMPROVEMENT",
+          "checks": [
+            {
+              "check": "Adequate results length (100+ words)",
+              "status": "PASS",
+              "feedback": "Explain the findings in sufficient detail.",
+              "score": 1
+            },
+            {
+              "check": "Findings discussed",
+              "status": "NEEDS IMPROVEMENT",
+              "feedback": "Clearly explain what the experiments revealed.",
+              "score": 0
+            },
+            {
+              "check": "Numerical evidence present",
+              "status": "PASS",
+              "feedback": "Include numerical results where applicable.",
+              "score": 1
+            },
+            {
+              "check": "Performance or evaluation metrics present",
+              "status": "NEEDS IMPROVEMENT",
+              "feedback": "Report suitable evaluation metrics.",
+              "score": 0
+            },
+            {
+              "check": "Comparison or interpretation present",
+              "status": "NEEDS IMPROVEMENT",
+              "feedback": "Interpret the results or compare them with a baseline.",
+              "score": 0
+            },
+            {
+              "check": "Figures or tables referenced",
+              "status": "PASS",
+              "feedback": "Reference relevant figures or tables in the text, if applicable.",
+              "score": 1
+            }
+          ],
+          "suggestions": [
+            "Clearly explain what the experiments revealed.",
+            "Report suitable evaluation metrics.",
+            "Interpret the results or compare them with a baseline."
+          ]
+        },
+        "Conclusion": {
+          "section": "Conclusion",
+          "words": 1432,
+          "score": 40.0,
+          "status": "NEEDS IMPROVEMENT",
+          "checks": [
+            {
+              "check": "Adequate conclusion length (80+ words)",
+              "status": "PASS",
+              "feedback": "Provide a meaningful summary of the research.",
+              "score": 1
+            },
+            {
+              "check": "Main findings summarized",
+              "status": "NEEDS IMPROVEMENT",
+              "feedback": "Summarize the most important research findings.",
+              "score": 0
+            },
+            {
+              "check": "Research contribution explained",
+              "status": "NEEDS IMPROVEMENT",
+              "feedback": "Explain what the research contributes.",
+              "score": 0
+            },
+            {
+              "check": "Limitations discussed",
+              "status": "PASS",
+              "feedback": "Discuss limitations of the research.",
+              "score": 1
+            },
+            {
+              "check": "Future work suggested",
+              "status": "NEEDS IMPROVEMENT",
+              "feedback": "Mention possible future improvements or research.",
+              "score": 0
+            }
+          ],
+          "suggestions": [
+            "Summarize the most important research findings.",
+            "Explain what the research contributes.",
+            "Mention possible future improvements or research."
+          ]
+        }
+      },
+      "suggestions": [
+        {
+          "Section": "Abstract",
+          "Suggestion": "Mention the main results or findings."
+        },
+        {
+          "Section": "Abstract",
+          "Suggestion": "Explain the main outcome or contribution."
+        },
+        {
+          "Section": "Methodology",
+          "Suggestion": "Explain the research process step by step."
+        },
+        {
+          "Section": "Methodology",
+          "Suggestion": "Add details that would help another researcher reproduce the work."
+        },
+        {
+          "Section": "Results",
+          "Suggestion": "Clearly explain what the experiments revealed."
+        },
+        {
+          "Section": "Results",
+          "Suggestion": "Report suitable evaluation metrics."
+        },
+        {
+          "Section": "Results",
+          "Suggestion": "Interpret the results or compare them with a baseline."
+        },
+        {
+          "Section": "Conclusion",
+          "Suggestion": "Summarize the most important research findings."
+        },
+        {
+          "Section": "Conclusion",
+          "Suggestion": "Explain what the research contributes."
+        },
+        {
+          "Section": "Conclusion",
+          "Suggestion": "Mention possible future improvements or research."
+        }
+      ],
+      "disclaimer": "Checklist-based structural and completeness assessment; not a scientific validity or originality certification."
+    },
+    "quality": {
+      "filename": "MITS_03.01_02.pdf",
+      "is_pdf": true,
+      "total_pages": 15,
+      "figures_detected": 16,
+      "tables_detected": 0,
+      "missing_figure_captions": 3,
+      "missing_table_captions": 0,
+      "low_res_figures": 14,
+      "numbering_issues_count": 0,
+      "total_issues": 17,
+      "figure_score": 46.88,
+      "table_score": 100.0,
+      "overall_score": 46.88,
+      "correction_percentage": 17.65,
+      "remaining_percentage": 82.35,
+      "figures": [
+        {
+          "id": 1,
+          "page": 1,
+          "width": 92,
+          "height": 92,
+          "dpi": 222.55,
+          "missing_caption": true,
+          "low_resolution": true,
+          "caption_text": null,
+          "caption_number": null
+        },
+        {
+          "id": 2,
+          "page": 1,
+          "width": 472,
+          "height": 145,
+          "dpi": 350.76,
+          "missing_caption": true,
+          "low_resolution": false,
+          "caption_text": null,
+          "caption_number": null
+        },
+        {
+          "id": 3,
+          "page": 1,
+          "width": 121,
+          "height": 121,
+          "dpi": 302.5,
+          "missing_caption": true,
+          "low_resolution": false,
+          "caption_text": null,
+          "caption_number": null
+        },
+        {
+          "id": 4,
+          "page": 5,
+          "width": 295,
+          "height": 164,
+          "dpi": 92.5,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 1. Guidelines for packing a refrigerated vehicle [6]",
+          "caption_number": 1
+        },
+        {
+          "id": 5,
+          "page": 5,
+          "width": 442,
+          "height": 307,
+          "dpi": 138.6,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 2. Mono-temp and bi-temp trailers [13]",
+          "caption_number": 2
+        },
+        {
+          "id": 6,
+          "page": 6,
+          "width": 489,
+          "height": 245,
+          "dpi": 127.78,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 3. Reusable passive container and single-use insulated carton [6]",
+          "caption_number": 3
+        },
+        {
+          "id": 7,
+          "page": 6,
+          "width": 549,
+          "height": 190,
+          "dpi": 143.46,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 4. Active air transport container [14]",
+          "caption_number": 4
+        },
+        {
+          "id": 8,
+          "page": 8,
+          "width": 335,
+          "height": 351,
+          "dpi": 105.05,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 5. Different types of CIs [6]",
+          "caption_number": 5
+        },
+        {
+          "id": 9,
+          "page": 8,
+          "width": 353,
+          "height": 169,
+          "dpi": 184.49,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 6. Different types of CTTIs [12]",
+          "caption_number": 6
+        },
+        {
+          "id": 10,
+          "page": 9,
+          "width": 660,
+          "height": 226,
+          "dpi": 159.21,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 7. Different types of ETIs [12]",
+          "caption_number": 7
+        },
+        {
+          "id": 11,
+          "page": 9,
+          "width": 418,
+          "height": 219,
+          "dpi": 145.64,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 8. Different types of EDLMs [12]",
+          "caption_number": 8
+        },
+        {
+          "id": 12,
+          "page": 10,
+          "width": 663,
+          "height": 196,
+          "dpi": 148.5,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 9. Different types of EDIs [12]",
+          "caption_number": 9
+        },
+        {
+          "id": 13,
+          "page": 10,
+          "width": 348,
+          "height": 247,
+          "dpi": 109.13,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 10. Type of TMEL [12]",
+          "caption_number": 10
+        },
+        {
+          "id": 14,
+          "page": 11,
+          "width": 624,
+          "height": 376,
+          "dpi": 155.29,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 11. Devices for temperature monitoring in warehouse [17, 24]",
+          "caption_number": 11
+        },
+        {
+          "id": 15,
+          "page": 11,
+          "width": 423,
+          "height": 314,
+          "dpi": 132.65,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 12. Different warehousing factors [23]",
+          "caption_number": 12
+        },
+        {
+          "id": 16,
+          "page": 12,
+          "width": 525,
+          "height": 308,
+          "dpi": 137.18,
+          "missing_caption": false,
+          "low_resolution": true,
+          "caption_text": "Figure 13. Data loggers for temperature monitoring in warehouse [23]",
+          "caption_number": 13
+        }
+      ],
+      "tables": [],
+      "captions": [
+        {
+          "type": "Figure",
+          "number": 1,
+          "page": 5,
+          "text": "Figure 1. Guidelines for packing a refrigerated vehicle [6]"
+        },
+        {
+          "type": "Figure",
+          "number": 2,
+          "page": 5,
+          "text": "Figure 2. Mono-temp and bi-temp trailers [13]"
+        },
+        {
+          "type": "Figure",
+          "number": 3,
+          "page": 6,
+          "text": "Figure 3. Reusable passive container and single-use insulated carton [6]"
+        },
+        {
+          "type": "Figure",
+          "number": 4,
+          "page": 6,
+          "text": "Figure 4. Active air transport container [14]"
+        },
+        {
+          "type": "Figure",
+          "number": 5,
+          "page": 8,
+          "text": "Figure 5. Different types of CIs [6]"
+        },
+        {
+          "type": "Figure",
+          "number": 6,
+          "page": 8,
+          "text": "Figure 6. Different types of CTTIs [12]"
+        },
+        {
+          "type": "Figure",
+          "number": 7,
+          "page": 9,
+          "text": "Figure 7. Different types of ETIs [12]"
+        },
+        {
+          "type": "Figure",
+          "number": 8,
+          "page": 9,
+          "text": "Figure 8. Different types of EDLMs [12]"
+        },
+        {
+          "type": "Figure",
+          "number": 9,
+          "page": 10,
+          "text": "Figure 9. Different types of EDIs [12]"
+        },
+        {
+          "type": "Figure",
+          "number": 10,
+          "page": 10,
+          "text": "Figure 10. Type of TMEL [12]"
+        },
+        {
+          "type": "Figure",
+          "number": 11,
+          "page": 11,
+          "text": "Figure 11. Devices for temperature monitoring in warehouse [17, 24]"
+        },
+        {
+          "type": "Figure",
+          "number": 12,
+          "page": 11,
+          "text": "Figure 12. Different warehousing factors [23]"
+        },
+        {
+          "type": "Figure",
+          "number": 13,
+          "page": 12,
+          "text": "Figure 13. Data loggers for temperature monitoring in warehouse [23]"
+        }
+      ],
+      "findings": [
+        {
+          "ID": 1,
+          "Type": "Figure",
+          "Page": 1,
+          "Issue": "MISSING CAPTION",
+          "Details": "Figure image 1 has no nearby caption."
+        },
+        {
+          "ID": 2,
+          "Type": "Figure",
+          "Page": 1,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 222.55 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 3,
+          "Type": "Figure",
+          "Page": 1,
+          "Issue": "MISSING CAPTION",
+          "Details": "Figure image 2 has no nearby caption."
+        },
+        {
+          "ID": 4,
+          "Type": "Figure",
+          "Page": 1,
+          "Issue": "MISSING CAPTION",
+          "Details": "Figure image 3 has no nearby caption."
+        },
+        {
+          "ID": 5,
+          "Type": "Figure",
+          "Page": 5,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 92.5 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 6,
+          "Type": "Figure",
+          "Page": 5,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 138.6 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 7,
+          "Type": "Figure",
+          "Page": 6,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 127.78 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 8,
+          "Type": "Figure",
+          "Page": 6,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 143.46 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 9,
+          "Type": "Figure",
+          "Page": 8,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 105.05 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 10,
+          "Type": "Figure",
+          "Page": 8,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 184.49 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 11,
+          "Type": "Figure",
+          "Page": 9,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 159.21 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 12,
+          "Type": "Figure",
+          "Page": 9,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 145.64 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 13,
+          "Type": "Figure",
+          "Page": 10,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 148.5 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 14,
+          "Type": "Figure",
+          "Page": 10,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 109.13 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 15,
+          "Type": "Figure",
+          "Page": 11,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 155.29 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 16,
+          "Type": "Figure",
+          "Page": 11,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 132.65 DPI (recommended >= 300 DPI)"
+        },
+        {
+          "ID": 17,
+          "Type": "Figure",
+          "Page": 12,
+          "Issue": "LOW RESOLUTION",
+          "Details": "Effective resolution: 137.18 DPI (recommended >= 300 DPI)"
+        }
+      ],
+      "artifacts": {
+        "annotated_pdf": "annotated_original.pdf",
+        "regenerated_pdf": "regenerated_simplified_paper.pdf",
+        "detail_csv": "detailed_validation.csv",
+        "summary_csv": "validation_summary.csv",
+        "accuracy_csv": "manual_accuracy_review.csv"
+      },
+      "summary": {
+        "Uploaded Paper": "MITS_03.01_02.pdf",
+        "Total Pages": 15,
+        "Figures Detected": 16,
+        "Tables Detected": 0,
+        "Missing Figure Captions": 3,
+        "Missing Table Captions": 0,
+        "Low Resolution Figures": 14,
+        "Numbering Issues": 0,
+        "Total Issues": 17,
+        "Figure Validation Percentage": 46.88,
+        "Table Validation Percentage": 100.0,
+        "Overall Quality Score": 46.88,
+        "Correction Coverage Percentage": 17.65,
+        "Remaining Issue Percentage": 82.35,
+        "True Detection Accuracy": "Requires manual verification"
+      }
+    }
+  },
+  "readiness": {
+    "overall_readiness_score": 56.58,
+    "verdict": "Needs Revision \u2014 Major Pre-Publication Improvements Required",
+    "tab_scores": {
+      "Citation Verification": 16.8,
+      "Grammar & Style": 98.31,
+      "Novelty Indicator": 22.72,
+      "Originality (Anti-Plagiarism)": 88.76,
+      "Technical Review": 66.0,
+      "Figure & Table Quality": 46.88
+    },
+    "blockers": [
+      "11 high-severity citation metadata/alignment issue(s)",
+      "Low estimated novelty (22.72%)",
+      "Figure/Table issues: 14 low-DPI, 3 missing figure captions, 0 missing table captions"
+    ]
+  }
+}

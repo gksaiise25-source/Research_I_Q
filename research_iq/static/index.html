@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research_IQ — Pre-Publication Paper Validation Suite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <!-- Top Navigation Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">IQ</div>
+        <div>
+          <div class="brand-name">Research_IQ</div>
+          <div class="brand-sub">Pre-Publication Research Paper Testing &amp; Validation</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="btnModules" class="btn btn-ghost" type="button" title="View connected .pkl modules">
+          <span class="dot-green"></span> 7 Modules Connected
+        </button>
+        <button id="btnSettings" class="btn btn-ghost" type="button">API Settings</button>
+        <button id="btnSample" class="btn btn-outline" type="button">Load Sample (.pkl)</button>
+        <label class="btn btn-primary upload-trigger" for="paperFileInput">
+          Upload Paper (PDF / DOCX / TXT)
+        </label>
+        <input id="paperFileInput" type="file" accept=".pdf,.docx,.txt" hidden />
+      </div>
+    </div>
+  </header>
+
+  <!-- Readiness Summary Strip -->
+  <section id="readinessStrip" class="readiness-strip hidden">
+    <div class="readiness-inner">
+      <div class="readiness-left">
+        <div class="readiness-badge" id="readinessScoreBadge">--%</div>
+        <div>
+          <div class="readiness-title">
+            <span id="activePaperName">No file loaded</span>
+            <span id="sampleTag" class="pill pill-blue hidden">Sample .pkl Dataset</span>
+          </div>
+          <div class="readiness-verdict" id="readinessVerdict">Upload a manuscript to begin pre-publication testing.</div>
+        </div>
+      </div>
+      <div class="readiness-right">
+        <button id="btnExportAllJson" class="btn btn-outline btn-sm" type="button">Export Full JSON</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7-Tab Navigation -->
+  <nav class="tabs-bar" aria-label="Research_IQ Analysis Tabs">
+    <div class="tabs-inner">
+      <button class="tab-btn active" data-tab="citation" type="button">
+        <span>1. Citation Analysis</span>
+        <span class="tab-pill" id="pill-citation">—</span>
+      </button>
+      <button class="tab-btn" data-tab="grammar" type="button">
+        <span>2. Grammar &amp; Style</span>
+        <span class="tab-pill" id="pill-grammar">—</span>
+      </button>
+      <button class="tab-btn" data-tab="novelty" type="button">
+        <span>3. Novelty Analysis</span>
+        <span class="tab-pill" id="pill-novelty">—</span>
+      </button>
+      <button class="tab-btn" data-tab="plagiarism" type="button">
+        <span>4. Plagiarism Risk</span>
+        <span class="tab-pill" id="pill-plagiarism">—</span>
+      </button>
+      <button class="tab-btn" data-tab="technical" type="button">
+        <span>5. Technical Review</span>
+        <span class="tab-pill" id="pill-technical">—</span>
+      </button>
+      <button class="tab-btn" data-tab="quality" type="button">
+        <span>6. Figure &amp; Table Quality</span>
+        <span class="tab-pill" id="pill-quality">—</span>
+      </button>
+      <button class="tab-btn tab-chat" data-tab="chatbot" type="button">
+        <span>7. Research_IQ Chatbot</span>
+        <span class="tab-pill pill-accent">AI</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Workspace -->
+  <main class="main-container">
+    <!-- Empty / Upload Hero State -->
+    <section id="emptyState" class="empty-hero">
+      <div id="dropZone" class="drop-zone">
+        <div class="drop-icon">📄</div>
+        <h1>Test Your Research Paper Before Publishing</h1>
+        <p>
+          Upload your manuscript (<strong>PDF, DOCX, or TXT</strong>) to benchmark it against published
+          literature across all <strong>6 validation engines</strong>—Citations, Grammar, Novelty,
+          Plagiarism Risk, Technical Review, and Figure/Table Quality—and ask the
+          <strong>Research_IQ Chatbot</strong> anything about the findings.
+        </p>
+        <div class="hero-cta-row">
+          <label class="btn btn-primary btn-lg" for="paperFileInput">Choose Manuscript File</label>
+          <button id="btnSampleHero" class="btn btn-outline btn-lg" type="button">Explore Sample Paper (.pkl)</button>
+        </div>
+        <div class="hero-feature-grid">
+          <div class="hero-feat"><strong>1. Citation Analysis</strong><span>Verifies references &amp; DOIs against Crossref, OpenAlex &amp; Semantic Scholar</span></div>
+          <div class="hero-feat"><strong>2. Grammar &amp; Style</strong><span>Detects typos, grammar, punctuation &amp; academic style issues</span></div>
+          <div class="hero-feat"><strong>3. Novelty Analysis</strong><span>Measures semantic overlap vs. published papers &amp; scores novelty</span></div>
+          <div class="hero-feat"><strong>4. Plagiarism Risk</strong><span>Passage-level semantic, lexical &amp; 5-gram screening + PDF highlights</span></div>
+          <div class="hero-feat"><strong>5. Technical Review</strong><span>Evaluates Abstract, Intro, Methods, Results &amp; Conclusion completeness</span></div>
+          <div class="hero-feat"><strong>6. Quality &amp; Regen</strong><span>Audits figure DPI, captions, tables &amp; regenerates clean PDF</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loading Overlay -->
+    <section id="loadingState" class="loading-card hidden">
+      <div class="spinner"></div>
+      <h2>Running 6 Pre-Publication Validation Engines…</h2>
+      <p id="loadingSubtitle">Extracting text, checking citations, auditing grammar, querying published literature, reviewing structure, and inspecting figures &amp; tables.</p>
+    </section>
+
+    <!-- Tab Panels -->
+    <section id="tabPanels" class="hidden">
+      <!-- TAB 1: CITATION ANALYSIS -->
+      <div id="panel-citation" class="tab-panel active"></div>
+
+      <!-- TAB 2: GRAMMAR & STYLE -->
+      <div id="panel-grammar" class="tab-panel"></div>
+
+      <!-- TAB 3: NOVELTY ANALYSIS -->
+      <div id="panel-novelty" class="tab-panel"></div>
+
+      <!-- TAB 4: PLAGIARISM RISK -->
+      <div id="panel-plagiarism" class="tab-panel"></div>
+
+      <!-- TAB 5: AUTOMATED TECHNICAL REVIEW -->
+      <div id="panel-technical" class="tab-panel"></div>
+
+      <!-- TAB 6: FIGURE & TABLE QUALITY -->
+      <div id="panel-quality" class="tab-panel"></div>
+
+      <!-- TAB 7: RESEARCH_IQ CHATBOT -->
+      <div id="panel-chatbot" class="tab-panel"></div>
+    </section>
+  </main>
+
+  <!-- Connected Modules Modal -->
+  <div id="modulesModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Connected Feature Modules (7 .pkl Files)</h3>
+        <button class="modal-close" data-close="modulesModal" type="button">&times;</button>
+      </div>
+      <div id="modulesModalBody" class="modal-body">Loading…</div>
+    </div>
+  </div>
+
+  <!-- Settings Modal -->
+  <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>API &amp; Verification Settings</h3>
+        <button class="modal-close" data-close="settingsModal" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted">
+          Research_IQ works out-of-the-box using free scholarly APIs (OpenAlex &amp; Crossref) and our built-in analytical chatbot.
+          Optionally add your own keys below for Semantic Scholar Snippet/Paper Search or LLM-powered chat synthesis.
+        </p>
+        <div class="form-group">
+          <label for="s2KeyInput">Semantic Scholar API Key (Optional)</label>
+          <input id="s2KeyInput" type="password" placeholder="Optional x-api-key for Semantic Scholar" />
+        </div>
+        <div class="form-group">
+          <label for="geminiKeyInput">Gemini API Key (Optional — Tab 7 Chatbot)</label>
+          <input id="geminiKeyInput" type="password" placeholder="Optional Gemini API key" />
+        </div>
+        <div class="form-group">
+          <label for="openaiKeyInput">OpenAI API Key (Optional — Tab 7 Chatbot)</label>
+          <input id="openaiKeyInput" type="password" placeholder="Optional OpenAI API key" />
+        </div>
+        <div class="form-check">
+          <input id="verifyOnlineToggle" type="checkbox" checked />
+          <label for="verifyOnlineToggle">Verify references online (Crossref / OpenAlex / Semantic Scholar)</label>
+        </div>
+        <div class="modal-footer">
+          <button id="btnSaveSettings" class="btn btn-primary" type="button">Save Settings</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
